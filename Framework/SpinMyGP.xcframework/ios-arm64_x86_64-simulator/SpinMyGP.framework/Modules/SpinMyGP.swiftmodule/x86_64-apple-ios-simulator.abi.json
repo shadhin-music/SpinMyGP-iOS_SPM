@@ -1089,12 +1089,12 @@
               {
                 "kind": "TypeFunc",
                 "name": "Function",
-                "printedName": "(SpinMyGP.SpinMyGPEvent.Type) -> (Swift.String, Swift.Int) -> SpinMyGP.SpinMyGPEvent",
+                "printedName": "(SpinMyGP.SpinMyGPEvent.Type) -> (Swift.String, Swift.String) -> SpinMyGP.SpinMyGPEvent",
                 "children": [
                   {
                     "kind": "TypeFunc",
                     "name": "Function",
-                    "printedName": "(Swift.String, Swift.Int) -> SpinMyGP.SpinMyGPEvent",
+                    "printedName": "(Swift.String, Swift.String) -> SpinMyGP.SpinMyGPEvent",
                     "children": [
                       {
                         "kind": "TypeNominal",
@@ -1105,7 +1105,7 @@
                       {
                         "kind": "TypeNominal",
                         "name": "Tuple",
-                        "printedName": "(rewardName: Swift.String, segmentId: Swift.Int)",
+                        "printedName": "(rewardName: Swift.String, segmentId: Swift.String)",
                         "children": [
                           {
                             "kind": "TypeNominal",
@@ -1115,9 +1115,9 @@
                           },
                           {
                             "kind": "TypeNominal",
-                            "name": "Int",
-                            "printedName": "Swift.Int",
-                            "usr": "s:Si"
+                            "name": "String",
+                            "printedName": "Swift.String",
+                            "usr": "s:SS"
                           }
                         ]
                       }
@@ -1140,8 +1140,8 @@
               }
             ],
             "declKind": "EnumElement",
-            "usr": "s:8SpinMyGP0aB7GPEventO10spinResultyACSS_SitcACmF",
-            "mangledName": "$s8SpinMyGP0aB7GPEventO10spinResultyACSS_SitcACmF",
+            "usr": "s:8SpinMyGP0aB7GPEventO10spinResultyACSS_SStcACmF",
+            "mangledName": "$s8SpinMyGP0aB7GPEventO10spinResultyACSS_SStcACmF",
             "moduleName": "SpinMyGP",
             "declAttributes": [
               "RawDocComment"
@@ -1710,6 +1710,34 @@
             "declAttributes": [
               "Final",
               "AccessControl"
+            ],
+            "funcSelfKind": "NonMutating"
+          },
+          {
+            "kind": "Function",
+            "name": "refreshToken",
+            "printedName": "refreshToken(_:)",
+            "children": [
+              {
+                "kind": "TypeNominal",
+                "name": "Void",
+                "printedName": "()"
+              },
+              {
+                "kind": "TypeNominal",
+                "name": "String",
+                "printedName": "Swift.String",
+                "usr": "s:SS"
+              }
+            ],
+            "declKind": "Func",
+            "usr": "s:8SpinMyGP0aB9GPManagerC12refreshTokenyySSF",
+            "mangledName": "$s8SpinMyGP0aB9GPManagerC12refreshTokenyySSF",
+            "moduleName": "SpinMyGP",
+            "declAttributes": [
+              "Final",
+              "AccessControl",
+              "RawDocComment"
             ],
             "funcSelfKind": "NonMutating"
           }
@@ -2298,6 +2326,90 @@
       "value": "\"HistoryCell\""
     },
     {
+      "filePath": "\/Users\/mah\/Documents\/Win\/Spin_MyGP\/SpinMyGP-iOS\/spinmygp-ios\/SpinMyGP\/SpinMyGP\/History\/HistoryViewController.swift",
+      "kind": "StringLiteral",
+      "offset": 414,
+      "length": 24,
+      "value": "\"clock.arrow.circlepath\""
+    },
+    {
+      "filePath": "\/Users\/mah\/Documents\/Win\/Spin_MyGP\/SpinMyGP-iOS\/spinmygp-ios\/SpinMyGP\/SpinMyGP\/History\/HistoryViewController.swift",
+      "kind": "FloatLiteral",
+      "offset": 508,
+      "length": 4,
+      "value": "0.40"
+    },
+    {
+      "filePath": "\/Users\/mah\/Documents\/Win\/Spin_MyGP\/SpinMyGP-iOS\/spinmygp-ios\/SpinMyGP\/SpinMyGP\/History\/HistoryViewController.swift",
+      "kind": "IntegerLiteral",
+      "offset": 658,
+      "length": 2,
+      "value": "48"
+    },
+    {
+      "filePath": "\/Users\/mah\/Documents\/Win\/Spin_MyGP\/SpinMyGP-iOS\/spinmygp-ios\/SpinMyGP\/SpinMyGP\/History\/HistoryViewController.swift",
+      "kind": "StringLiteral",
+      "offset": 740,
+      "length": 14,
+      "value": "\"No Spins yet\""
+    },
+    {
+      "filePath": "\/Users\/mah\/Documents\/Win\/Spin_MyGP\/SpinMyGP-iOS\/spinmygp-ios\/SpinMyGP\/SpinMyGP\/History\/HistoryViewController.swift",
+      "kind": "IntegerLiteral",
+      "offset": 799,
+      "length": 2,
+      "value": "18"
+    },
+    {
+      "filePath": "\/Users\/mah\/Documents\/Win\/Spin_MyGP\/SpinMyGP-iOS\/spinmygp-ios\/SpinMyGP\/SpinMyGP\/History\/HistoryViewController.swift",
+      "kind": "StringLiteral",
+      "offset": 952,
+      "length": 41,
+      "value": "\"Start spinning to see your history here\""
+    },
+    {
+      "filePath": "\/Users\/mah\/Documents\/Win\/Spin_MyGP\/SpinMyGP-iOS\/spinmygp-ios\/SpinMyGP\/SpinMyGP\/History\/HistoryViewController.swift",
+      "kind": "IntegerLiteral",
+      "offset": 1044,
+      "length": 2,
+      "value": "14"
+    },
+    {
+      "filePath": "\/Users\/mah\/Documents\/Win\/Spin_MyGP\/SpinMyGP-iOS\/spinmygp-ios\/SpinMyGP\/SpinMyGP\/History\/HistoryViewController.swift",
+      "kind": "FloatLiteral",
+      "offset": 1115,
+      "length": 4,
+      "value": "0.60"
+    },
+    {
+      "filePath": "\/Users\/mah\/Documents\/Win\/Spin_MyGP\/SpinMyGP-iOS\/spinmygp-ios\/SpinMyGP\/SpinMyGP\/History\/HistoryViewController.swift",
+      "kind": "IntegerLiteral",
+      "offset": 1205,
+      "length": 1,
+      "value": "0"
+    },
+    {
+      "filePath": "\/Users\/mah\/Documents\/Win\/Spin_MyGP\/SpinMyGP-iOS\/spinmygp-ios\/SpinMyGP\/SpinMyGP\/History\/HistoryViewController.swift",
+      "kind": "IntegerLiteral",
+      "offset": 1357,
+      "length": 2,
+      "value": "12"
+    },
+    {
+      "filePath": "\/Users\/mah\/Documents\/Win\/Spin_MyGP\/SpinMyGP-iOS\/spinmygp-ios\/SpinMyGP\/SpinMyGP\/History\/HistoryViewController.swift",
+      "kind": "IntegerLiteral",
+      "offset": 1499,
+      "length": 2,
+      "value": "56"
+    },
+    {
+      "filePath": "\/Users\/mah\/Documents\/Win\/Spin_MyGP\/SpinMyGP-iOS\/spinmygp-ios\/SpinMyGP\/SpinMyGP\/History\/HistoryViewController.swift",
+      "kind": "IntegerLiteral",
+      "offset": 1639,
+      "length": 2,
+      "value": "32"
+    },
+    {
       "filePath": "\/Users\/mah\/Documents\/Win\/Spin_MyGP\/SpinMyGP-iOS\/spinmygp-ios\/SpinMyGP\/SpinMyGP\/History\/HistoryViewModel.swift",
       "kind": "Array",
       "offset": 214,
@@ -2581,8 +2693,8 @@
       "filePath": "\/Users\/mah\/Documents\/Win\/Spin_MyGP\/SpinMyGP-iOS\/spinmygp-ios\/SpinMyGP\/SpinMyGP\/Network\/APIEndpoint.swift",
       "kind": "StringLiteral",
       "offset": 237,
-      "length": 33,
-      "value": "\"https:\/\/dev-gpspin.win2gain.com\""
+      "length": 29,
+      "value": "\"https:\/\/gpspin.win2gain.com\""
     },
     {
       "filePath": "\/Users\/mah\/Documents\/Win\/Spin_MyGP\/SpinMyGP-iOS\/spinmygp-ios\/SpinMyGP\/SpinMyGP\/Network\/SpinService.swift",
@@ -2594,259 +2706,259 @@
     {
       "filePath": "\/Users\/mah\/Documents\/Win\/Spin_MyGP\/SpinMyGP-iOS\/spinmygp-ios\/SpinMyGP\/SpinMyGP\/Network\/SpinService.swift",
       "kind": "StringLiteral",
-      "offset": 2786,
+      "offset": 2596,
       "length": 9,
       "value": "\"#1354E0\""
     },
     {
       "filePath": "\/Users\/mah\/Documents\/Win\/Spin_MyGP\/SpinMyGP-iOS\/spinmygp-ios\/SpinMyGP\/SpinMyGP\/Network\/SpinService.swift",
       "kind": "StringLiteral",
-      "offset": 2819,
+      "offset": 2629,
       "length": 9,
       "value": "\"#080652\""
     },
     {
       "filePath": "\/Users\/mah\/Documents\/Win\/Spin_MyGP\/SpinMyGP-iOS\/spinmygp-ios\/SpinMyGP\/SpinMyGP\/Network\/SpinService.swift",
       "kind": "StringLiteral",
-      "offset": 2852,
+      "offset": 2662,
       "length": 9,
       "value": "\"#380480\""
     },
     {
       "filePath": "\/Users\/mah\/Documents\/Win\/Spin_MyGP\/SpinMyGP-iOS\/spinmygp-ios\/SpinMyGP\/SpinMyGP\/Network\/SpinService.swift",
       "kind": "StringLiteral",
-      "offset": 2885,
+      "offset": 2695,
       "length": 9,
       "value": "\"#A29BFE\""
     },
     {
       "filePath": "\/Users\/mah\/Documents\/Win\/Spin_MyGP\/SpinMyGP-iOS\/spinmygp-ios\/SpinMyGP\/SpinMyGP\/Network\/SpinService.swift",
       "kind": "StringLiteral",
-      "offset": 2918,
+      "offset": 2728,
       "length": 9,
       "value": "\"#55EFC4\""
     },
     {
       "filePath": "\/Users\/mah\/Documents\/Win\/Spin_MyGP\/SpinMyGP-iOS\/spinmygp-ios\/SpinMyGP\/SpinMyGP\/Network\/SpinService.swift",
       "kind": "StringLiteral",
-      "offset": 2951,
+      "offset": 2761,
       "length": 9,
       "value": "\"#FD79A8\""
     },
     {
       "filePath": "\/Users\/mah\/Documents\/Win\/Spin_MyGP\/SpinMyGP-iOS\/spinmygp-ios\/SpinMyGP\/SpinMyGP\/Network\/SpinService.swift",
       "kind": "StringLiteral",
-      "offset": 2984,
+      "offset": 2794,
       "length": 9,
       "value": "\"#FFEAA7\""
     },
     {
       "filePath": "\/Users\/mah\/Documents\/Win\/Spin_MyGP\/SpinMyGP-iOS\/spinmygp-ios\/SpinMyGP\/SpinMyGP\/Network\/SpinService.swift",
       "kind": "StringLiteral",
-      "offset": 3017,
+      "offset": 2827,
       "length": 9,
       "value": "\"#FF7675\""
     },
     {
       "filePath": "\/Users\/mah\/Documents\/Win\/Spin_MyGP\/SpinMyGP-iOS\/spinmygp-ios\/SpinMyGP\/SpinMyGP\/Network\/SpinService.swift",
       "kind": "StringLiteral",
-      "offset": 3050,
+      "offset": 2860,
       "length": 9,
       "value": "\"#0984E3\""
     },
     {
       "filePath": "\/Users\/mah\/Documents\/Win\/Spin_MyGP\/SpinMyGP-iOS\/spinmygp-ios\/SpinMyGP\/SpinMyGP\/Spin\/NextSpinContainerView.swift",
       "kind": "StringLiteral",
-      "offset": 555,
+      "offset": 593,
       "length": 32,
       "value": "\"Try tomorrow for another spin!\""
     },
     {
       "filePath": "\/Users\/mah\/Documents\/Win\/Spin_MyGP\/SpinMyGP-iOS\/spinmygp-ios\/SpinMyGP\/SpinMyGP\/Spin\/NextSpinContainerView.swift",
       "kind": "IntegerLiteral",
-      "offset": 652,
+      "offset": 690,
       "length": 2,
       "value": "14"
     },
     {
       "filePath": "\/Users\/mah\/Documents\/Win\/Spin_MyGP\/SpinMyGP-iOS\/spinmygp-ios\/SpinMyGP\/SpinMyGP\/Spin\/NextSpinContainerView.swift",
       "kind": "BooleanLiteral",
-      "offset": 728,
+      "offset": 766,
       "length": 4,
       "value": "true"
     },
     {
       "filePath": "\/Users\/mah\/Documents\/Win\/Spin_MyGP\/SpinMyGP-iOS\/spinmygp-ios\/SpinMyGP\/SpinMyGP\/Spin\/NextSpinContainerView.swift",
       "kind": "FloatLiteral",
-      "offset": 764,
+      "offset": 802,
       "length": 3,
       "value": "0.8"
     },
     {
       "filePath": "\/Users\/mah\/Documents\/Win\/Spin_MyGP\/SpinMyGP-iOS\/spinmygp-ios\/SpinMyGP\/SpinMyGP\/Spin\/NextSpinContainerView.swift",
       "kind": "StringLiteral",
-      "offset": 966,
+      "offset": 1004,
       "length": 11,
       "value": "\"Notify Me\""
     },
     {
       "filePath": "\/Users\/mah\/Documents\/Win\/Spin_MyGP\/SpinMyGP-iOS\/spinmygp-ios\/SpinMyGP\/SpinMyGP\/Spin\/NextSpinContainerView.swift",
       "kind": "IntegerLiteral",
-      "offset": 1001,
+      "offset": 1039,
       "length": 2,
       "value": "15"
     },
     {
       "filePath": "\/Users\/mah\/Documents\/Win\/Spin_MyGP\/SpinMyGP-iOS\/spinmygp-ios\/SpinMyGP\/SpinMyGP\/Spin\/NextSpinContainerView.swift",
       "kind": "StringLiteral",
-      "offset": 1066,
+      "offset": 1104,
       "length": 9,
       "value": "\"#48E0FB\""
     },
     {
       "filePath": "\/Users\/mah\/Documents\/Win\/Spin_MyGP\/SpinMyGP-iOS\/spinmygp-ios\/SpinMyGP\/SpinMyGP\/Spin\/NextSpinContainerView.swift",
       "kind": "StringLiteral",
-      "offset": 1107,
+      "offset": 1145,
       "length": 9,
       "value": "\"#276EEE\""
     },
     {
       "filePath": "\/Users\/mah\/Documents\/Win\/Spin_MyGP\/SpinMyGP-iOS\/spinmygp-ios\/SpinMyGP\/SpinMyGP\/Spin\/NextSpinContainerView.swift",
       "kind": "StringLiteral",
-      "offset": 1148,
+      "offset": 1186,
       "length": 9,
       "value": "\"#3131D2\""
     },
     {
       "filePath": "\/Users\/mah\/Documents\/Win\/Spin_MyGP\/SpinMyGP-iOS\/spinmygp-ios\/SpinMyGP\/SpinMyGP\/Spin\/NextSpinContainerView.swift",
       "kind": "StringLiteral",
-      "offset": 1189,
+      "offset": 1227,
       "length": 9,
       "value": "\"#1354E0\""
     },
     {
       "filePath": "\/Users\/mah\/Documents\/Win\/Spin_MyGP\/SpinMyGP-iOS\/spinmygp-ios\/SpinMyGP\/SpinMyGP\/Spin\/NextSpinContainerView.swift",
       "kind": "StringLiteral",
-      "offset": 1253,
+      "offset": 1291,
       "length": 11,
       "value": "\"bell.fill\""
     },
     {
       "filePath": "\/Users\/mah\/Documents\/Win\/Spin_MyGP\/SpinMyGP-iOS\/spinmygp-ios\/SpinMyGP\/SpinMyGP\/Spin\/NextSpinContainerView.swift",
       "kind": "StringLiteral",
-      "offset": 1439,
+      "offset": 1477,
       "length": 14,
       "value": "\"We'll notify\""
     },
     {
       "filePath": "\/Users\/mah\/Documents\/Win\/Spin_MyGP\/SpinMyGP-iOS\/spinmygp-ios\/SpinMyGP\/SpinMyGP\/Spin\/NextSpinContainerView.swift",
       "kind": "IntegerLiteral",
-      "offset": 1477,
+      "offset": 1515,
       "length": 2,
       "value": "14"
     },
     {
       "filePath": "\/Users\/mah\/Documents\/Win\/Spin_MyGP\/SpinMyGP-iOS\/spinmygp-ios\/SpinMyGP\/SpinMyGP\/Spin\/NextSpinContainerView.swift",
       "kind": "StringLiteral",
-      "offset": 1542,
+      "offset": 1580,
       "length": 9,
       "value": "\"#00C950\""
     },
     {
       "filePath": "\/Users\/mah\/Documents\/Win\/Spin_MyGP\/SpinMyGP-iOS\/spinmygp-ios\/SpinMyGP\/SpinMyGP\/Spin\/NextSpinContainerView.swift",
       "kind": "StringLiteral",
-      "offset": 1583,
+      "offset": 1621,
       "length": 9,
       "value": "\"#7EC200\""
     },
     {
       "filePath": "\/Users\/mah\/Documents\/Win\/Spin_MyGP\/SpinMyGP-iOS\/spinmygp-ios\/SpinMyGP\/SpinMyGP\/Spin\/NextSpinContainerView.swift",
       "kind": "StringLiteral",
-      "offset": 1644,
+      "offset": 1682,
       "length": 14,
       "value": "\"line-md_bell\""
     },
     {
       "filePath": "\/Users\/mah\/Documents\/Win\/Spin_MyGP\/SpinMyGP-iOS\/spinmygp-ios\/SpinMyGP\/SpinMyGP\/Spin\/NextSpinContainerView.swift",
       "kind": "StringLiteral",
-      "offset": 1683,
+      "offset": 1721,
       "length": 11,
       "value": "\"bell.fill\""
     },
     {
       "filePath": "\/Users\/mah\/Documents\/Win\/Spin_MyGP\/SpinMyGP-iOS\/spinmygp-ios\/SpinMyGP\/SpinMyGP\/Spin\/NextSpinContainerView.swift",
       "kind": "BooleanLiteral",
-      "offset": 1756,
+      "offset": 1794,
       "length": 5,
       "value": "false"
     },
     {
       "filePath": "\/Users\/mah\/Documents\/Win\/Spin_MyGP\/SpinMyGP-iOS\/spinmygp-ios\/SpinMyGP\/SpinMyGP\/Spin\/NextSpinContainerView.swift",
       "kind": "IntegerLiteral",
-      "offset": 2052,
+      "offset": 2090,
       "length": 2,
       "value": "23"
     },
     {
       "filePath": "\/Users\/mah\/Documents\/Win\/Spin_MyGP\/SpinMyGP-iOS\/spinmygp-ios\/SpinMyGP\/SpinMyGP\/Spin\/NextSpinContainerView.swift",
       "kind": "IntegerLiteral",
-      "offset": 2057,
+      "offset": 2095,
       "length": 4,
       "value": "3600"
     },
     {
       "filePath": "\/Users\/mah\/Documents\/Win\/Spin_MyGP\/SpinMyGP-iOS\/spinmygp-ios\/SpinMyGP\/SpinMyGP\/Spin\/NextSpinContainerView.swift",
       "kind": "IntegerLiteral",
-      "offset": 2064,
+      "offset": 2102,
       "length": 2,
       "value": "59"
     },
     {
       "filePath": "\/Users\/mah\/Documents\/Win\/Spin_MyGP\/SpinMyGP-iOS\/spinmygp-ios\/SpinMyGP\/SpinMyGP\/Spin\/NextSpinContainerView.swift",
       "kind": "IntegerLiteral",
-      "offset": 2069,
+      "offset": 2107,
       "length": 2,
       "value": "60"
     },
     {
       "filePath": "\/Users\/mah\/Documents\/Win\/Spin_MyGP\/SpinMyGP-iOS\/spinmygp-ios\/SpinMyGP\/SpinMyGP\/Spin\/NextSpinContainerView.swift",
       "kind": "IntegerLiteral",
-      "offset": 2074,
+      "offset": 2112,
       "length": 2,
       "value": "45"
     },
     {
       "filePath": "\/Users\/mah\/Documents\/Win\/Spin_MyGP\/SpinMyGP-iOS\/spinmygp-ios\/SpinMyGP\/SpinMyGP\/Spin\/NextSpinContainerView.swift",
       "kind": "IntegerLiteral",
-      "offset": 2265,
+      "offset": 2303,
       "length": 2,
       "value": "23"
     },
     {
       "filePath": "\/Users\/mah\/Documents\/Win\/Spin_MyGP\/SpinMyGP-iOS\/spinmygp-ios\/SpinMyGP\/SpinMyGP\/Spin\/NextSpinContainerView.swift",
       "kind": "IntegerLiteral",
-      "offset": 2270,
+      "offset": 2308,
       "length": 4,
       "value": "3600"
     },
     {
       "filePath": "\/Users\/mah\/Documents\/Win\/Spin_MyGP\/SpinMyGP-iOS\/spinmygp-ios\/SpinMyGP\/SpinMyGP\/Spin\/NextSpinContainerView.swift",
       "kind": "IntegerLiteral",
-      "offset": 2277,
+      "offset": 2315,
       "length": 2,
       "value": "59"
     },
     {
       "filePath": "\/Users\/mah\/Documents\/Win\/Spin_MyGP\/SpinMyGP-iOS\/spinmygp-ios\/SpinMyGP\/SpinMyGP\/Spin\/NextSpinContainerView.swift",
       "kind": "IntegerLiteral",
-      "offset": 2282,
+      "offset": 2320,
       "length": 2,
       "value": "60"
     },
     {
       "filePath": "\/Users\/mah\/Documents\/Win\/Spin_MyGP\/SpinMyGP-iOS\/spinmygp-ios\/SpinMyGP\/SpinMyGP\/Spin\/NextSpinContainerView.swift",
       "kind": "IntegerLiteral",
-      "offset": 2287,
+      "offset": 2325,
       "length": 2,
       "value": "45"
     },
@@ -3210,7 +3322,7 @@
     {
       "filePath": "\/Users\/mah\/Documents\/Win\/Spin_MyGP\/SpinMyGP-iOS\/spinmygp-ios\/SpinMyGP\/SpinMyGP\/Spin\/SpinExperienceViewController.swift",
       "kind": "BooleanLiteral",
-      "offset": 8754,
+      "offset": 9097,
       "length": 4,
       "value": "true"
     },
@@ -3280,77 +3392,77 @@
     {
       "filePath": "\/Users\/mah\/Documents\/Win\/Spin_MyGP\/SpinMyGP-iOS\/spinmygp-ios\/SpinMyGP\/SpinMyGP\/Spin\/SpinWheelModels.swift",
       "kind": "IntegerLiteral",
-      "offset": 2652,
+      "offset": 2681,
       "length": 1,
       "value": "0"
     },
     {
       "filePath": "\/Users\/mah\/Documents\/Win\/Spin_MyGP\/SpinMyGP-iOS\/spinmygp-ios\/SpinMyGP\/SpinMyGP\/Spin\/SpinWheelModels.swift",
       "kind": "FloatLiteral",
-      "offset": 2686,
+      "offset": 2715,
       "length": 3,
       "value": "4.0"
     },
     {
       "filePath": "\/Users\/mah\/Documents\/Win\/Spin_MyGP\/SpinMyGP-iOS\/spinmygp-ios\/SpinMyGP\/SpinMyGP\/Spin\/SpinWheelModels.swift",
       "kind": "IntegerLiteral",
-      "offset": 2724,
+      "offset": 2753,
       "length": 1,
       "value": "5"
     },
     {
       "filePath": "\/Users\/mah\/Documents\/Win\/Spin_MyGP\/SpinMyGP-iOS\/spinmygp-ios\/SpinMyGP\/SpinMyGP\/Spin\/SpinWheelModels.swift",
       "kind": "StringLiteral",
-      "offset": 3017,
+      "offset": 3046,
       "length": 2,
       "value": "\"\""
     },
     {
       "filePath": "\/Users\/mah\/Documents\/Win\/Spin_MyGP\/SpinMyGP-iOS\/spinmygp-ios\/SpinMyGP\/SpinMyGP\/Spin\/SpinWheelModels.swift",
       "kind": "StringLiteral",
-      "offset": 3420,
+      "offset": 3449,
       "length": 2,
       "value": "\"\""
     },
     {
       "filePath": "\/Users\/mah\/Documents\/Win\/Spin_MyGP\/SpinMyGP-iOS\/spinmygp-ios\/SpinMyGP\/SpinMyGP\/Spin\/SpinWheelModels.swift",
       "kind": "StringLiteral",
-      "offset": 5433,
+      "offset": 5462,
       "length": 10,
       "value": "\"PHYSICAL\""
     },
     {
       "filePath": "\/Users\/mah\/Documents\/Win\/Spin_MyGP\/SpinMyGP-iOS\/spinmygp-ios\/SpinMyGP\/SpinMyGP\/Spin\/SpinWheelModels.swift",
       "kind": "StringLiteral",
-      "offset": 5464,
+      "offset": 5493,
       "length": 10,
       "value": "\"INTERNET\""
     },
     {
       "filePath": "\/Users\/mah\/Documents\/Win\/Spin_MyGP\/SpinMyGP-iOS\/spinmygp-ios\/SpinMyGP\/SpinMyGP\/Spin\/SpinWheelModels.swift",
       "kind": "StringLiteral",
-      "offset": 5495,
+      "offset": 5524,
       "length": 11,
       "value": "\"GP_POINTS\""
     },
     {
       "filePath": "\/Users\/mah\/Documents\/Win\/Spin_MyGP\/SpinMyGP-iOS\/spinmygp-ios\/SpinMyGP\/SpinMyGP\/Spin\/SpinWheelModels.swift",
       "kind": "StringLiteral",
-      "offset": 5527,
+      "offset": 5556,
       "length": 10,
       "value": "\"TALKTIME\""
     },
     {
       "filePath": "\/Users\/mah\/Documents\/Win\/Spin_MyGP\/SpinMyGP-iOS\/spinmygp-ios\/SpinMyGP\/SpinMyGP\/Spin\/SpinWheelModels.swift",
       "kind": "StringLiteral",
-      "offset": 5558,
+      "offset": 5587,
       "length": 9,
       "value": "\"UNKNOWN\""
     },
     {
       "filePath": "\/Users\/mah\/Documents\/Win\/Spin_MyGP\/SpinMyGP-iOS\/spinmygp-ios\/SpinMyGP\/SpinMyGP\/Spin\/SpinWheelModels.swift",
       "kind": "StringLiteral",
-      "offset": 5588,
+      "offset": 5617,
       "length": 9,
       "value": "\"NOTHING\""
     },
@@ -4526,350 +4638,350 @@
     {
       "filePath": "\/Users\/mah\/Documents\/Win\/Spin_MyGP\/SpinMyGP-iOS\/spinmygp-ios\/SpinMyGP\/SpinMyGP\/Spin\/SpinWheelViewController.swift",
       "kind": "StringLiteral",
-      "offset": 734,
+      "offset": 737,
       "length": 16,
       "value": "\"spinwheel_logo\""
     },
     {
       "filePath": "\/Users\/mah\/Documents\/Win\/Spin_MyGP\/SpinMyGP-iOS\/spinmygp-ios\/SpinMyGP\/SpinMyGP\/Spin\/SpinWheelViewController.swift",
       "kind": "StringLiteral",
-      "offset": 1012,
+      "offset": 1015,
       "length": 10,
       "value": "\"Spinning\""
     },
     {
       "filePath": "\/Users\/mah\/Documents\/Win\/Spin_MyGP\/SpinMyGP-iOS\/spinmygp-ios\/SpinMyGP\/SpinMyGP\/Spin\/SpinWheelViewController.swift",
       "kind": "IntegerLiteral",
-      "offset": 1075,
+      "offset": 1078,
       "length": 2,
       "value": "52"
     },
     {
       "filePath": "\/Users\/mah\/Documents\/Win\/Spin_MyGP\/SpinMyGP-iOS\/spinmygp-ios\/SpinMyGP\/SpinMyGP\/Spin\/SpinWheelViewController.swift",
       "kind": "BooleanLiteral",
-      "offset": 1175,
+      "offset": 1178,
       "length": 4,
       "value": "true"
     },
     {
       "filePath": "\/Users\/mah\/Documents\/Win\/Spin_MyGP\/SpinMyGP-iOS\/spinmygp-ios\/SpinMyGP\/SpinMyGP\/Spin\/SpinWheelViewController.swift",
       "kind": "StringLiteral",
-      "offset": 1516,
+      "offset": 1519,
       "length": 9,
       "value": "\"#190A4F\""
     },
     {
       "filePath": "\/Users\/mah\/Documents\/Win\/Spin_MyGP\/SpinMyGP-iOS\/spinmygp-ios\/SpinMyGP\/SpinMyGP\/Spin\/SpinWheelViewController.swift",
       "kind": "FloatLiteral",
-      "offset": 1546,
+      "offset": 1549,
       "length": 3,
       "value": "0.5"
     },
     {
       "filePath": "\/Users\/mah\/Documents\/Win\/Spin_MyGP\/SpinMyGP-iOS\/spinmygp-ios\/SpinMyGP\/SpinMyGP\/Spin\/SpinWheelViewController.swift",
       "kind": "BooleanLiteral",
-      "offset": 1583,
+      "offset": 1586,
       "length": 4,
       "value": "true"
     },
     {
       "filePath": "\/Users\/mah\/Documents\/Win\/Spin_MyGP\/SpinMyGP-iOS\/spinmygp-ios\/SpinMyGP\/SpinMyGP\/Spin\/SpinWheelViewController.swift",
       "kind": "StringLiteral",
-      "offset": 2007,
+      "offset": 2010,
       "length": 13,
       "value": "\"Spin to Win\""
     },
     {
       "filePath": "\/Users\/mah\/Documents\/Win\/Spin_MyGP\/SpinMyGP-iOS\/spinmygp-ios\/SpinMyGP\/SpinMyGP\/Spin\/SpinWheelViewController.swift",
       "kind": "IntegerLiteral",
-      "offset": 2044,
+      "offset": 2047,
       "length": 2,
       "value": "24"
     },
     {
       "filePath": "\/Users\/mah\/Documents\/Win\/Spin_MyGP\/SpinMyGP-iOS\/spinmygp-ios\/SpinMyGP\/SpinMyGP\/Spin\/SpinWheelViewController.swift",
       "kind": "StringLiteral",
-      "offset": 2141,
+      "offset": 2144,
       "length": 9,
       "value": "\"#48E0FB\""
     },
     {
       "filePath": "\/Users\/mah\/Documents\/Win\/Spin_MyGP\/SpinMyGP-iOS\/spinmygp-ios\/SpinMyGP\/SpinMyGP\/Spin\/SpinWheelViewController.swift",
       "kind": "StringLiteral",
-      "offset": 2182,
+      "offset": 2185,
       "length": 9,
       "value": "\"#276EEE\""
     },
     {
       "filePath": "\/Users\/mah\/Documents\/Win\/Spin_MyGP\/SpinMyGP-iOS\/spinmygp-ios\/SpinMyGP\/SpinMyGP\/Spin\/SpinWheelViewController.swift",
       "kind": "StringLiteral",
-      "offset": 2223,
+      "offset": 2226,
       "length": 9,
       "value": "\"#3131D2\""
     },
     {
       "filePath": "\/Users\/mah\/Documents\/Win\/Spin_MyGP\/SpinMyGP-iOS\/spinmygp-ios\/SpinMyGP\/SpinMyGP\/Spin\/SpinWheelViewController.swift",
       "kind": "StringLiteral",
-      "offset": 2264,
+      "offset": 2267,
       "length": 9,
       "value": "\"#1354E0\""
     },
     {
       "filePath": "\/Users\/mah\/Documents\/Win\/Spin_MyGP\/SpinMyGP-iOS\/spinmygp-ios\/SpinMyGP\/SpinMyGP\/Spin\/SpinWheelViewController.swift",
       "kind": "BooleanLiteral",
-      "offset": 2516,
+      "offset": 2519,
       "length": 4,
       "value": "true"
     },
     {
       "filePath": "\/Users\/mah\/Documents\/Win\/Spin_MyGP\/SpinMyGP-iOS\/spinmygp-ios\/SpinMyGP\/SpinMyGP\/Spin\/SpinWheelViewController.swift",
       "kind": "FloatLiteral",
-      "offset": 2721,
+      "offset": 2724,
       "length": 3,
       "value": "0.4"
     },
     {
       "filePath": "\/Users\/mah\/Documents\/Win\/Spin_MyGP\/SpinMyGP-iOS\/spinmygp-ios\/SpinMyGP\/SpinMyGP\/Spin\/SpinWheelViewController.swift",
       "kind": "IntegerLiteral",
-      "offset": 2744,
+      "offset": 2747,
       "length": 1,
       "value": "0"
     },
     {
       "filePath": "\/Users\/mah\/Documents\/Win\/Spin_MyGP\/SpinMyGP-iOS\/spinmygp-ios\/SpinMyGP\/SpinMyGP\/Spin\/SpinWheelViewController.swift",
       "kind": "BooleanLiteral",
-      "offset": 3055,
+      "offset": 3058,
       "length": 4,
       "value": "true"
     },
     {
       "filePath": "\/Users\/mah\/Documents\/Win\/Spin_MyGP\/SpinMyGP-iOS\/spinmygp-ios\/SpinMyGP\/SpinMyGP\/Spin\/SpinWheelViewController.swift",
       "kind": "IntegerLiteral",
-      "offset": 3273,
+      "offset": 3276,
       "length": 2,
       "value": "16"
     },
     {
       "filePath": "\/Users\/mah\/Documents\/Win\/Spin_MyGP\/SpinMyGP-iOS\/spinmygp-ios\/SpinMyGP\/SpinMyGP\/Spin\/SpinWheelViewController.swift",
       "kind": "FloatLiteral",
-      "offset": 3329,
+      "offset": 3332,
       "length": 4,
       "value": "0.85"
     },
     {
       "filePath": "\/Users\/mah\/Documents\/Win\/Spin_MyGP\/SpinMyGP-iOS\/spinmygp-ios\/SpinMyGP\/SpinMyGP\/Spin\/SpinWheelViewController.swift",
       "kind": "IntegerLiteral",
-      "offset": 3403,
+      "offset": 3406,
       "length": 1,
       "value": "0"
     },
     {
       "filePath": "\/Users\/mah\/Documents\/Win\/Spin_MyGP\/SpinMyGP-iOS\/spinmygp-ios\/SpinMyGP\/SpinMyGP\/Spin\/SpinWheelViewController.swift",
       "kind": "BooleanLiteral",
-      "offset": 3545,
+      "offset": 3548,
       "length": 4,
       "value": "true"
     },
     {
       "filePath": "\/Users\/mah\/Documents\/Win\/Spin_MyGP\/SpinMyGP-iOS\/spinmygp-ios\/SpinMyGP\/SpinMyGP\/Spin\/SpinWheelViewController.swift",
       "kind": "StringLiteral",
-      "offset": 3639,
+      "offset": 3642,
       "length": 26,
       "value": "\"exclamationmark.triangle\""
     },
     {
       "filePath": "\/Users\/mah\/Documents\/Win\/Spin_MyGP\/SpinMyGP-iOS\/spinmygp-ios\/SpinMyGP\/SpinMyGP\/Spin\/SpinWheelViewController.swift",
       "kind": "StringLiteral",
-      "offset": 4232,
+      "offset": 4235,
       "length": 11,
       "value": "\"Try Again\""
     },
     {
       "filePath": "\/Users\/mah\/Documents\/Win\/Spin_MyGP\/SpinMyGP-iOS\/spinmygp-ios\/SpinMyGP\/SpinMyGP\/Spin\/SpinWheelViewController.swift",
       "kind": "StringLiteral",
-      "offset": 4290,
+      "offset": 4293,
       "length": 9,
       "value": "\"#48E0FB\""
     },
     {
       "filePath": "\/Users\/mah\/Documents\/Win\/Spin_MyGP\/SpinMyGP-iOS\/spinmygp-ios\/SpinMyGP\/SpinMyGP\/Spin\/SpinWheelViewController.swift",
       "kind": "StringLiteral",
-      "offset": 4327,
+      "offset": 4330,
       "length": 9,
       "value": "\"#276EEE\""
     },
     {
       "filePath": "\/Users\/mah\/Documents\/Win\/Spin_MyGP\/SpinMyGP-iOS\/spinmygp-ios\/SpinMyGP\/SpinMyGP\/Spin\/SpinWheelViewController.swift",
       "kind": "StringLiteral",
-      "offset": 4364,
+      "offset": 4367,
       "length": 9,
       "value": "\"#3131D2\""
     },
     {
       "filePath": "\/Users\/mah\/Documents\/Win\/Spin_MyGP\/SpinMyGP-iOS\/spinmygp-ios\/SpinMyGP\/SpinMyGP\/Spin\/SpinWheelViewController.swift",
       "kind": "StringLiteral",
-      "offset": 4401,
+      "offset": 4404,
       "length": 9,
       "value": "\"#1354E0\""
     },
     {
       "filePath": "\/Users\/mah\/Documents\/Win\/Spin_MyGP\/SpinMyGP-iOS\/spinmygp-ios\/SpinMyGP\/SpinMyGP\/Spin\/SpinWheelViewController.swift",
       "kind": "StringLiteral",
-      "offset": 4474,
+      "offset": 4477,
       "length": 9,
       "value": "\"#1354E0\""
     },
     {
       "filePath": "\/Users\/mah\/Documents\/Win\/Spin_MyGP\/SpinMyGP-iOS\/spinmygp-ios\/SpinMyGP\/SpinMyGP\/Spin\/SpinWheelViewController.swift",
       "kind": "IntegerLiteral",
-      "offset": 4526,
+      "offset": 4529,
       "length": 2,
       "value": "22"
     },
     {
       "filePath": "\/Users\/mah\/Documents\/Win\/Spin_MyGP\/SpinMyGP-iOS\/spinmygp-ios\/SpinMyGP\/SpinMyGP\/Spin\/SpinWheelViewController.swift",
       "kind": "IntegerLiteral",
-      "offset": 4881,
+      "offset": 4884,
       "length": 2,
       "value": "16"
     },
     {
       "filePath": "\/Users\/mah\/Documents\/Win\/Spin_MyGP\/SpinMyGP-iOS\/spinmygp-ios\/SpinMyGP\/SpinMyGP\/Spin\/SpinWheelViewController.swift",
       "kind": "IntegerLiteral",
-      "offset": 5042,
+      "offset": 5045,
       "length": 2,
       "value": "44"
     },
     {
       "filePath": "\/Users\/mah\/Documents\/Win\/Spin_MyGP\/SpinMyGP-iOS\/spinmygp-ios\/SpinMyGP\/SpinMyGP\/Spin\/SpinWheelViewController.swift",
       "kind": "IntegerLiteral",
-      "offset": 5242,
+      "offset": 5245,
       "length": 2,
       "value": "16"
     },
     {
       "filePath": "\/Users\/mah\/Documents\/Win\/Spin_MyGP\/SpinMyGP-iOS\/spinmygp-ios\/SpinMyGP\/SpinMyGP\/Spin\/SpinWheelViewController.swift",
       "kind": "IntegerLiteral",
-      "offset": 5303,
+      "offset": 5306,
       "length": 2,
       "value": "24"
     },
     {
       "filePath": "\/Users\/mah\/Documents\/Win\/Spin_MyGP\/SpinMyGP-iOS\/spinmygp-ios\/SpinMyGP\/SpinMyGP\/Spin\/SpinWheelViewController.swift",
       "kind": "IntegerLiteral",
-      "offset": 5430,
+      "offset": 5433,
       "length": 3,
       "value": "160"
     },
     {
       "filePath": "\/Users\/mah\/Documents\/Win\/Spin_MyGP\/SpinMyGP-iOS\/spinmygp-ios\/SpinMyGP\/SpinMyGP\/Spin\/SpinWheelViewController.swift",
       "kind": "IntegerLiteral",
-      "offset": 5465,
+      "offset": 5468,
       "length": 2,
       "value": "44"
     },
     {
       "filePath": "\/Users\/mah\/Documents\/Win\/Spin_MyGP\/SpinMyGP-iOS\/spinmygp-ios\/SpinMyGP\/SpinMyGP\/Spin\/SpinWheelViewController.swift",
       "kind": "IntegerLiteral",
-      "offset": 5704,
+      "offset": 5707,
       "length": 1,
       "value": "0"
     },
     {
       "filePath": "\/Users\/mah\/Documents\/Win\/Spin_MyGP\/SpinMyGP-iOS\/spinmygp-ios\/SpinMyGP\/SpinMyGP\/Spin\/SpinWheelViewController.swift",
       "kind": "IntegerLiteral",
-      "offset": 18821,
+      "offset": 19521,
       "length": 2,
       "value": "23"
     },
     {
       "filePath": "\/Users\/mah\/Documents\/Win\/Spin_MyGP\/SpinMyGP-iOS\/spinmygp-ios\/SpinMyGP\/SpinMyGP\/Spin\/SpinWheelViewController.swift",
       "kind": "IntegerLiteral",
-      "offset": 18826,
+      "offset": 19526,
       "length": 4,
       "value": "3600"
     },
     {
       "filePath": "\/Users\/mah\/Documents\/Win\/Spin_MyGP\/SpinMyGP-iOS\/spinmygp-ios\/SpinMyGP\/SpinMyGP\/Spin\/SpinWheelViewController.swift",
       "kind": "IntegerLiteral",
-      "offset": 18833,
+      "offset": 19533,
       "length": 2,
       "value": "59"
     },
     {
       "filePath": "\/Users\/mah\/Documents\/Win\/Spin_MyGP\/SpinMyGP-iOS\/spinmygp-ios\/SpinMyGP\/SpinMyGP\/Spin\/SpinWheelViewController.swift",
       "kind": "IntegerLiteral",
-      "offset": 18838,
+      "offset": 19538,
       "length": 2,
       "value": "60"
     },
     {
       "filePath": "\/Users\/mah\/Documents\/Win\/Spin_MyGP\/SpinMyGP-iOS\/spinmygp-ios\/SpinMyGP\/SpinMyGP\/Spin\/SpinWheelViewController.swift",
       "kind": "IntegerLiteral",
-      "offset": 18843,
+      "offset": 19543,
       "length": 2,
       "value": "59"
     },
     {
       "filePath": "\/Users\/mah\/Documents\/Win\/Spin_MyGP\/SpinMyGP-iOS\/spinmygp-ios\/SpinMyGP\/SpinMyGP\/Spin\/SpinWheelViewController.swift",
       "kind": "IntegerLiteral",
-      "offset": 20271,
+      "offset": 20971,
       "length": 2,
       "value": "23"
     },
     {
       "filePath": "\/Users\/mah\/Documents\/Win\/Spin_MyGP\/SpinMyGP-iOS\/spinmygp-ios\/SpinMyGP\/SpinMyGP\/Spin\/SpinWheelViewController.swift",
       "kind": "IntegerLiteral",
-      "offset": 20276,
+      "offset": 20976,
       "length": 4,
       "value": "3600"
     },
     {
       "filePath": "\/Users\/mah\/Documents\/Win\/Spin_MyGP\/SpinMyGP-iOS\/spinmygp-ios\/SpinMyGP\/SpinMyGP\/Spin\/SpinWheelViewController.swift",
       "kind": "IntegerLiteral",
-      "offset": 20283,
+      "offset": 20983,
       "length": 2,
       "value": "59"
     },
     {
       "filePath": "\/Users\/mah\/Documents\/Win\/Spin_MyGP\/SpinMyGP-iOS\/spinmygp-ios\/SpinMyGP\/SpinMyGP\/Spin\/SpinWheelViewController.swift",
       "kind": "IntegerLiteral",
-      "offset": 20288,
+      "offset": 20988,
       "length": 2,
       "value": "60"
     },
     {
       "filePath": "\/Users\/mah\/Documents\/Win\/Spin_MyGP\/SpinMyGP-iOS\/spinmygp-ios\/SpinMyGP\/SpinMyGP\/Spin\/SpinWheelViewController.swift",
       "kind": "IntegerLiteral",
-      "offset": 20293,
+      "offset": 20993,
       "length": 2,
       "value": "59"
     },
     {
       "filePath": "\/Users\/mah\/Documents\/Win\/Spin_MyGP\/SpinMyGP-iOS\/spinmygp-ios\/SpinMyGP\/SpinMyGP\/Spin\/SpinWheelViewController.swift",
       "kind": "StringLiteral",
-      "offset": 20763,
+      "offset": 21463,
       "length": 26,
       "value": "\"Spin Wheel - Full Screen\""
     },
     {
       "filePath": "\/Users\/mah\/Documents\/Win\/Spin_MyGP\/SpinMyGP-iOS\/spinmygp-ios\/SpinMyGP\/SpinMyGP\/Spin\/SpinWheelViewModel.swift",
       "kind": "BooleanLiteral",
-      "offset": 1392,
+      "offset": 1439,
       "length": 5,
       "value": "false"
     },
     {
       "filePath": "\/Users\/mah\/Documents\/Win\/Spin_MyGP\/SpinMyGP-iOS\/spinmygp-ios\/SpinMyGP\/SpinMyGP\/Spin\/SpinWheelViewModel.swift",
       "kind": "StringLiteral",
-      "offset": 1413,
+      "offset": 1460,
       "length": 2,
       "value": "\"\""
     },
     {
       "filePath": "\/Users\/mah\/Documents\/Win\/Spin_MyGP\/SpinMyGP-iOS\/spinmygp-ios\/SpinMyGP\/SpinMyGP\/Spin\/SpinWheelViewModel.swift",
       "kind": "IntegerLiteral",
-      "offset": 2416,
+      "offset": 2584,
       "length": 1,
       "value": "6"
     },
@@ -5520,28 +5632,28 @@
     {
       "filePath": "\/Users\/mah\/Documents\/Win\/Spin_MyGP\/SpinMyGP-iOS\/spinmygp-ios\/SpinMyGP\/SpinMyGP\/Spin Rewards\/TimerView.swift",
       "kind": "IntegerLiteral",
-      "offset": 617,
+      "offset": 651,
       "length": 1,
       "value": "0"
     },
     {
       "filePath": "\/Users\/mah\/Documents\/Win\/Spin_MyGP\/SpinMyGP-iOS\/spinmygp-ios\/SpinMyGP\/SpinMyGP\/Spin Rewards\/TimerView.swift",
       "kind": "IntegerLiteral",
-      "offset": 1073,
+      "offset": 1107,
       "length": 2,
       "value": "16"
     },
     {
       "filePath": "\/Users\/mah\/Documents\/Win\/Spin_MyGP\/SpinMyGP-iOS\/spinmygp-ios\/SpinMyGP\/SpinMyGP\/Spin Rewards\/TimerView.swift",
       "kind": "IntegerLiteral",
-      "offset": 1097,
+      "offset": 1131,
       "length": 2,
       "value": "10"
     },
     {
       "filePath": "\/Users\/mah\/Documents\/Win\/Spin_MyGP\/SpinMyGP-iOS\/spinmygp-ios\/SpinMyGP\/SpinMyGP\/Spin Rewards\/TimerView.swift",
       "kind": "IntegerLiteral",
-      "offset": 1122,
+      "offset": 1156,
       "length": 2,
       "value": "16"
     },
