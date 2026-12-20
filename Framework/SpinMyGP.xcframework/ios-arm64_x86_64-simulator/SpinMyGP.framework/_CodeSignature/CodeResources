@@ -14,7 +14,7 @@
 		</data>
 		<key>Modules/SpinMyGP.swiftmodule/arm64-apple-ios-simulator.abi.json</key>
 		<data>
-		KeYJrYkDDEXVIcsb3dGBF1OqIiI=
+		7qFx2KqFHYXcJBWhQ6QaNEQpEKk=
 		</data>
 		<key>Modules/SpinMyGP.swiftmodule/arm64-apple-ios-simulator.private.swiftinterface</key>
 		<data>
@@ -30,11 +30,11 @@
 		</data>
 		<key>Modules/SpinMyGP.swiftmodule/arm64-apple-ios-simulator.swiftmodule</key>
 		<data>
-		GRCccDOpiilyLf8vq3BOjtpOtgM=
+		+3jQEu7C6ipFCtvzHtawJUNNkLY=
 		</data>
 		<key>Modules/SpinMyGP.swiftmodule/x86_64-apple-ios-simulator.abi.json</key>
 		<data>
-		KeYJrYkDDEXVIcsb3dGBF1OqIiI=
+		7qFx2KqFHYXcJBWhQ6QaNEQpEKk=
 		</data>
 		<key>Modules/SpinMyGP.swiftmodule/x86_64-apple-ios-simulator.private.swiftinterface</key>
 		<data>
@@ -50,7 +50,7 @@
 		</data>
 		<key>Modules/SpinMyGP.swiftmodule/x86_64-apple-ios-simulator.swiftmodule</key>
 		<data>
-		div7k/sFsePXqNcSDT8cMfVXIvI=
+		vTn+wK5EOsl/Qtx8b6FAJEkFl1I=
 		</data>
 		<key>Roboto-Bold.ttf</key>
 		<data>
@@ -98,7 +98,7 @@
 		<dict>
 			<key>hash2</key>
 			<data>
-			x030YHopLgjbuibksUuLrllH1iOXNz88T48yEfW+MgA=
+			lF//mBWSqJ7kO0YdNvj40S+buaAU2Bjv7Klh90DlY9c=
 			</data>
 		</dict>
 		<key>Modules/SpinMyGP.swiftmodule/arm64-apple-ios-simulator.private.swiftinterface</key>
@@ -126,14 +126,14 @@
 		<dict>
 			<key>hash2</key>
 			<data>
-			zMgGamf3hGdZQsZFJvFHoK5B2jk1dEpCpRQz08I7MYE=
+			vPBCVUGy0eapYSOQic2oVx2nDzZ9LlNqjSRoRVs9l6g=
 			</data>
 		</dict>
 		<key>Modules/SpinMyGP.swiftmodule/x86_64-apple-ios-simulator.abi.json</key>
 		<dict>
 			<key>hash2</key>
 			<data>
-			x030YHopLgjbuibksUuLrllH1iOXNz88T48yEfW+MgA=
+			lF//mBWSqJ7kO0YdNvj40S+buaAU2Bjv7Klh90DlY9c=
 			</data>
 		</dict>
 		<key>Modules/SpinMyGP.swiftmodule/x86_64-apple-ios-simulator.private.swiftinterface</key>
@@ -161,7 +161,7 @@
 		<dict>
 			<key>hash2</key>
 			<data>
-			PF8lwr7xPIxWPd9D2kuUvgIQof4B+mQMPdMG+AN2vM0=
+			BokPBQsae/QqTLyVbBjV1I0ymfxtpSALZfqfhxMmxHA=
 			</data>
 		</dict>
 		<key>Roboto-Bold.ttf</key>
