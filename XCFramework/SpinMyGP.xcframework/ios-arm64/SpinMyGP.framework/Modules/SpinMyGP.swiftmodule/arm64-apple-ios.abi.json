@@ -148,6 +148,13 @@
         "name": "UIKit",
         "printedName": "UIKit",
         "declKind": "Import",
+        "moduleName": "SpinMyGP"
+      },
+      {
+        "kind": "Import",
+        "name": "UIKit",
+        "printedName": "UIKit",
+        "declKind": "Import",
         "moduleName": "SpinMyGP",
         "declAttributes": [
           "RawDocComment"
@@ -533,6 +540,80 @@
             "declKind": "EnumElement",
             "usr": "s:8SpinMyGP10RewardTypeO8talktimeyA2CmF",
             "mangledName": "$s8SpinMyGP10RewardTypeO8talktimeyA2CmF",
+            "moduleName": "SpinMyGP"
+          },
+          {
+            "kind": "Var",
+            "name": "voucher",
+            "printedName": "voucher",
+            "children": [
+              {
+                "kind": "TypeFunc",
+                "name": "Function",
+                "printedName": "(SpinMyGP.RewardType.Type) -> SpinMyGP.RewardType",
+                "children": [
+                  {
+                    "kind": "TypeNominal",
+                    "name": "RewardType",
+                    "printedName": "SpinMyGP.RewardType",
+                    "usr": "s:8SpinMyGP10RewardTypeO"
+                  },
+                  {
+                    "kind": "TypeNominal",
+                    "name": "Metatype",
+                    "printedName": "SpinMyGP.RewardType.Type",
+                    "children": [
+                      {
+                        "kind": "TypeNominal",
+                        "name": "RewardType",
+                        "printedName": "SpinMyGP.RewardType",
+                        "usr": "s:8SpinMyGP10RewardTypeO"
+                      }
+                    ]
+                  }
+                ]
+              }
+            ],
+            "declKind": "EnumElement",
+            "usr": "s:8SpinMyGP10RewardTypeO7voucheryA2CmF",
+            "mangledName": "$s8SpinMyGP10RewardTypeO7voucheryA2CmF",
+            "moduleName": "SpinMyGP"
+          },
+          {
+            "kind": "Var",
+            "name": "sms",
+            "printedName": "sms",
+            "children": [
+              {
+                "kind": "TypeFunc",
+                "name": "Function",
+                "printedName": "(SpinMyGP.RewardType.Type) -> SpinMyGP.RewardType",
+                "children": [
+                  {
+                    "kind": "TypeNominal",
+                    "name": "RewardType",
+                    "printedName": "SpinMyGP.RewardType",
+                    "usr": "s:8SpinMyGP10RewardTypeO"
+                  },
+                  {
+                    "kind": "TypeNominal",
+                    "name": "Metatype",
+                    "printedName": "SpinMyGP.RewardType.Type",
+                    "children": [
+                      {
+                        "kind": "TypeNominal",
+                        "name": "RewardType",
+                        "printedName": "SpinMyGP.RewardType",
+                        "usr": "s:8SpinMyGP10RewardTypeO"
+                      }
+                    ]
+                  }
+                ]
+              }
+            ],
+            "declKind": "EnumElement",
+            "usr": "s:8SpinMyGP10RewardTypeO3smsyA2CmF",
+            "mangledName": "$s8SpinMyGP10RewardTypeO3smsyA2CmF",
             "moduleName": "SpinMyGP"
           },
           {
@@ -972,6 +1053,528 @@
       },
       {
         "kind": "TypeDecl",
+        "name": "SpinMyGPEnvironment",
+        "printedName": "SpinMyGPEnvironment",
+        "children": [
+          {
+            "kind": "Var",
+            "name": "production",
+            "printedName": "production",
+            "children": [
+              {
+                "kind": "TypeFunc",
+                "name": "Function",
+                "printedName": "(SpinMyGP.SpinMyGPEnvironment.Type) -> SpinMyGP.SpinMyGPEnvironment",
+                "children": [
+                  {
+                    "kind": "TypeNominal",
+                    "name": "SpinMyGPEnvironment",
+                    "printedName": "SpinMyGP.SpinMyGPEnvironment",
+                    "usr": "s:8SpinMyGP0aB13GPEnvironmentO"
+                  },
+                  {
+                    "kind": "TypeNominal",
+                    "name": "Metatype",
+                    "printedName": "SpinMyGP.SpinMyGPEnvironment.Type",
+                    "children": [
+                      {
+                        "kind": "TypeNominal",
+                        "name": "SpinMyGPEnvironment",
+                        "printedName": "SpinMyGP.SpinMyGPEnvironment",
+                        "usr": "s:8SpinMyGP0aB13GPEnvironmentO"
+                      }
+                    ]
+                  }
+                ]
+              }
+            ],
+            "declKind": "EnumElement",
+            "usr": "s:8SpinMyGP0aB13GPEnvironmentO10productionyA2CmF",
+            "mangledName": "$s8SpinMyGP0aB13GPEnvironmentO10productionyA2CmF",
+            "moduleName": "SpinMyGP",
+            "declAttributes": [
+              "RawDocComment"
+            ]
+          },
+          {
+            "kind": "Var",
+            "name": "dev",
+            "printedName": "dev",
+            "children": [
+              {
+                "kind": "TypeFunc",
+                "name": "Function",
+                "printedName": "(SpinMyGP.SpinMyGPEnvironment.Type) -> SpinMyGP.SpinMyGPEnvironment",
+                "children": [
+                  {
+                    "kind": "TypeNominal",
+                    "name": "SpinMyGPEnvironment",
+                    "printedName": "SpinMyGP.SpinMyGPEnvironment",
+                    "usr": "s:8SpinMyGP0aB13GPEnvironmentO"
+                  },
+                  {
+                    "kind": "TypeNominal",
+                    "name": "Metatype",
+                    "printedName": "SpinMyGP.SpinMyGPEnvironment.Type",
+                    "children": [
+                      {
+                        "kind": "TypeNominal",
+                        "name": "SpinMyGPEnvironment",
+                        "printedName": "SpinMyGP.SpinMyGPEnvironment",
+                        "usr": "s:8SpinMyGP0aB13GPEnvironmentO"
+                      }
+                    ]
+                  }
+                ]
+              }
+            ],
+            "declKind": "EnumElement",
+            "usr": "s:8SpinMyGP0aB13GPEnvironmentO3devyA2CmF",
+            "mangledName": "$s8SpinMyGP0aB13GPEnvironmentO3devyA2CmF",
+            "moduleName": "SpinMyGP",
+            "declAttributes": [
+              "RawDocComment"
+            ]
+          },
+          {
+            "kind": "Function",
+            "name": "==",
+            "printedName": "==(_:_:)",
+            "children": [
+              {
+                "kind": "TypeNominal",
+                "name": "Bool",
+                "printedName": "Swift.Bool",
+                "usr": "s:Sb"
+              },
+              {
+                "kind": "TypeNominal",
+                "name": "SpinMyGPEnvironment",
+                "printedName": "SpinMyGP.SpinMyGPEnvironment",
+                "usr": "s:8SpinMyGP0aB13GPEnvironmentO"
+              },
+              {
+                "kind": "TypeNominal",
+                "name": "SpinMyGPEnvironment",
+                "printedName": "SpinMyGP.SpinMyGPEnvironment",
+                "usr": "s:8SpinMyGP0aB13GPEnvironmentO"
+              }
+            ],
+            "declKind": "Func",
+            "usr": "s:8SpinMyGP0aB13GPEnvironmentO2eeoiySbAC_ACtFZ",
+            "mangledName": "$s8SpinMyGP0aB13GPEnvironmentO2eeoiySbAC_ACtFZ",
+            "moduleName": "SpinMyGP",
+            "static": true,
+            "implicit": true,
+            "funcSelfKind": "NonMutating"
+          },
+          {
+            "kind": "Var",
+            "name": "hashValue",
+            "printedName": "hashValue",
+            "children": [
+              {
+                "kind": "TypeNominal",
+                "name": "Int",
+                "printedName": "Swift.Int",
+                "usr": "s:Si"
+              }
+            ],
+            "declKind": "Var",
+            "usr": "s:8SpinMyGP0aB13GPEnvironmentO9hashValueSivp",
+            "mangledName": "$s8SpinMyGP0aB13GPEnvironmentO9hashValueSivp",
+            "moduleName": "SpinMyGP",
+            "implicit": true,
+            "accessors": [
+              {
+                "kind": "Accessor",
+                "name": "Get",
+                "printedName": "Get()",
+                "children": [
+                  {
+                    "kind": "TypeNominal",
+                    "name": "Int",
+                    "printedName": "Swift.Int",
+                    "usr": "s:Si"
+                  }
+                ],
+                "declKind": "Accessor",
+                "usr": "s:8SpinMyGP0aB13GPEnvironmentO9hashValueSivg",
+                "mangledName": "$s8SpinMyGP0aB13GPEnvironmentO9hashValueSivg",
+                "moduleName": "SpinMyGP",
+                "implicit": true,
+                "accessorKind": "get"
+              }
+            ]
+          },
+          {
+            "kind": "Function",
+            "name": "hash",
+            "printedName": "hash(into:)",
+            "children": [
+              {
+                "kind": "TypeNominal",
+                "name": "Void",
+                "printedName": "()"
+              },
+              {
+                "kind": "TypeNominal",
+                "name": "Hasher",
+                "printedName": "Swift.Hasher",
+                "paramValueOwnership": "InOut",
+                "usr": "s:s6HasherV"
+              }
+            ],
+            "declKind": "Func",
+            "usr": "s:8SpinMyGP0aB13GPEnvironmentO4hash4intoys6HasherVz_tF",
+            "mangledName": "$s8SpinMyGP0aB13GPEnvironmentO4hash4intoys6HasherVz_tF",
+            "moduleName": "SpinMyGP",
+            "implicit": true,
+            "funcSelfKind": "NonMutating"
+          }
+        ],
+        "declKind": "Enum",
+        "usr": "s:8SpinMyGP0aB13GPEnvironmentO",
+        "mangledName": "$s8SpinMyGP0aB13GPEnvironmentO",
+        "moduleName": "SpinMyGP",
+        "declAttributes": [
+          "AccessControl",
+          "RawDocComment"
+        ],
+        "conformances": [
+          {
+            "kind": "Conformance",
+            "name": "Copyable",
+            "printedName": "Copyable",
+            "usr": "s:s8CopyableP",
+            "mangledName": "$ss8CopyableP"
+          },
+          {
+            "kind": "Conformance",
+            "name": "Equatable",
+            "printedName": "Equatable",
+            "usr": "s:SQ",
+            "mangledName": "$sSQ"
+          },
+          {
+            "kind": "Conformance",
+            "name": "Escapable",
+            "printedName": "Escapable",
+            "usr": "s:s9EscapableP",
+            "mangledName": "$ss9EscapableP"
+          },
+          {
+            "kind": "Conformance",
+            "name": "Hashable",
+            "printedName": "Hashable",
+            "usr": "s:SH",
+            "mangledName": "$sSH"
+          }
+        ]
+      },
+      {
+        "kind": "TypeDecl",
+        "name": "SpinRewardResult",
+        "printedName": "SpinRewardResult",
+        "children": [
+          {
+            "kind": "Var",
+            "name": "rewardName",
+            "printedName": "rewardName",
+            "children": [
+              {
+                "kind": "TypeNominal",
+                "name": "String",
+                "printedName": "Swift.String",
+                "usr": "s:SS"
+              }
+            ],
+            "declKind": "Var",
+            "usr": "s:8SpinMyGP0A12RewardResultV10rewardNameSSvp",
+            "mangledName": "$s8SpinMyGP0A12RewardResultV10rewardNameSSvp",
+            "moduleName": "SpinMyGP",
+            "declAttributes": [
+              "HasStorage",
+              "AccessControl",
+              "RawDocComment"
+            ],
+            "isLet": true,
+            "hasStorage": true,
+            "accessors": [
+              {
+                "kind": "Accessor",
+                "name": "Get",
+                "printedName": "Get()",
+                "children": [
+                  {
+                    "kind": "TypeNominal",
+                    "name": "String",
+                    "printedName": "Swift.String",
+                    "usr": "s:SS"
+                  }
+                ],
+                "declKind": "Accessor",
+                "usr": "s:8SpinMyGP0A12RewardResultV10rewardNameSSvg",
+                "mangledName": "$s8SpinMyGP0A12RewardResultV10rewardNameSSvg",
+                "moduleName": "SpinMyGP",
+                "implicit": true,
+                "accessorKind": "get"
+              }
+            ]
+          },
+          {
+            "kind": "Var",
+            "name": "segmentId",
+            "printedName": "segmentId",
+            "children": [
+              {
+                "kind": "TypeNominal",
+                "name": "String",
+                "printedName": "Swift.String",
+                "usr": "s:SS"
+              }
+            ],
+            "declKind": "Var",
+            "usr": "s:8SpinMyGP0A12RewardResultV9segmentIdSSvp",
+            "mangledName": "$s8SpinMyGP0A12RewardResultV9segmentIdSSvp",
+            "moduleName": "SpinMyGP",
+            "declAttributes": [
+              "HasStorage",
+              "AccessControl",
+              "RawDocComment"
+            ],
+            "isLet": true,
+            "hasStorage": true,
+            "accessors": [
+              {
+                "kind": "Accessor",
+                "name": "Get",
+                "printedName": "Get()",
+                "children": [
+                  {
+                    "kind": "TypeNominal",
+                    "name": "String",
+                    "printedName": "Swift.String",
+                    "usr": "s:SS"
+                  }
+                ],
+                "declKind": "Accessor",
+                "usr": "s:8SpinMyGP0A12RewardResultV9segmentIdSSvg",
+                "mangledName": "$s8SpinMyGP0A12RewardResultV9segmentIdSSvg",
+                "moduleName": "SpinMyGP",
+                "implicit": true,
+                "accessorKind": "get"
+              }
+            ]
+          },
+          {
+            "kind": "Var",
+            "name": "rewardType",
+            "printedName": "rewardType",
+            "children": [
+              {
+                "kind": "TypeNominal",
+                "name": "RewardType",
+                "printedName": "SpinMyGP.RewardType",
+                "usr": "s:8SpinMyGP10RewardTypeO"
+              }
+            ],
+            "declKind": "Var",
+            "usr": "s:8SpinMyGP0A12RewardResultV10rewardTypeAA0dG0Ovp",
+            "mangledName": "$s8SpinMyGP0A12RewardResultV10rewardTypeAA0dG0Ovp",
+            "moduleName": "SpinMyGP",
+            "declAttributes": [
+              "HasStorage",
+              "AccessControl",
+              "RawDocComment"
+            ],
+            "isLet": true,
+            "hasStorage": true,
+            "accessors": [
+              {
+                "kind": "Accessor",
+                "name": "Get",
+                "printedName": "Get()",
+                "children": [
+                  {
+                    "kind": "TypeNominal",
+                    "name": "RewardType",
+                    "printedName": "SpinMyGP.RewardType",
+                    "usr": "s:8SpinMyGP10RewardTypeO"
+                  }
+                ],
+                "declKind": "Accessor",
+                "usr": "s:8SpinMyGP0A12RewardResultV10rewardTypeAA0dG0Ovg",
+                "mangledName": "$s8SpinMyGP0A12RewardResultV10rewardTypeAA0dG0Ovg",
+                "moduleName": "SpinMyGP",
+                "implicit": true,
+                "accessorKind": "get"
+              }
+            ]
+          },
+          {
+            "kind": "Var",
+            "name": "code",
+            "printedName": "code",
+            "children": [
+              {
+                "kind": "TypeNominal",
+                "name": "String",
+                "printedName": "Swift.String",
+                "usr": "s:SS"
+              }
+            ],
+            "declKind": "Var",
+            "usr": "s:8SpinMyGP0A12RewardResultV4codeSSvp",
+            "mangledName": "$s8SpinMyGP0A12RewardResultV4codeSSvp",
+            "moduleName": "SpinMyGP",
+            "declAttributes": [
+              "HasStorage",
+              "AccessControl",
+              "RawDocComment"
+            ],
+            "isLet": true,
+            "hasStorage": true,
+            "accessors": [
+              {
+                "kind": "Accessor",
+                "name": "Get",
+                "printedName": "Get()",
+                "children": [
+                  {
+                    "kind": "TypeNominal",
+                    "name": "String",
+                    "printedName": "Swift.String",
+                    "usr": "s:SS"
+                  }
+                ],
+                "declKind": "Accessor",
+                "usr": "s:8SpinMyGP0A12RewardResultV4codeSSvg",
+                "mangledName": "$s8SpinMyGP0A12RewardResultV4codeSSvg",
+                "moduleName": "SpinMyGP",
+                "implicit": true,
+                "accessorKind": "get"
+              }
+            ]
+          },
+          {
+            "kind": "Var",
+            "name": "sliceLabel",
+            "printedName": "sliceLabel",
+            "children": [
+              {
+                "kind": "TypeNominal",
+                "name": "String",
+                "printedName": "Swift.String",
+                "usr": "s:SS"
+              }
+            ],
+            "declKind": "Var",
+            "usr": "s:8SpinMyGP0A12RewardResultV10sliceLabelSSvp",
+            "mangledName": "$s8SpinMyGP0A12RewardResultV10sliceLabelSSvp",
+            "moduleName": "SpinMyGP",
+            "declAttributes": [
+              "HasStorage",
+              "AccessControl",
+              "RawDocComment"
+            ],
+            "isLet": true,
+            "hasStorage": true,
+            "accessors": [
+              {
+                "kind": "Accessor",
+                "name": "Get",
+                "printedName": "Get()",
+                "children": [
+                  {
+                    "kind": "TypeNominal",
+                    "name": "String",
+                    "printedName": "Swift.String",
+                    "usr": "s:SS"
+                  }
+                ],
+                "declKind": "Accessor",
+                "usr": "s:8SpinMyGP0A12RewardResultV10sliceLabelSSvg",
+                "mangledName": "$s8SpinMyGP0A12RewardResultV10sliceLabelSSvg",
+                "moduleName": "SpinMyGP",
+                "implicit": true,
+                "accessorKind": "get"
+              }
+            ]
+          },
+          {
+            "kind": "Var",
+            "name": "iconUrl",
+            "printedName": "iconUrl",
+            "children": [
+              {
+                "kind": "TypeNominal",
+                "name": "String",
+                "printedName": "Swift.String",
+                "usr": "s:SS"
+              }
+            ],
+            "declKind": "Var",
+            "usr": "s:8SpinMyGP0A12RewardResultV7iconUrlSSvp",
+            "mangledName": "$s8SpinMyGP0A12RewardResultV7iconUrlSSvp",
+            "moduleName": "SpinMyGP",
+            "declAttributes": [
+              "HasStorage",
+              "AccessControl",
+              "RawDocComment"
+            ],
+            "isLet": true,
+            "hasStorage": true,
+            "accessors": [
+              {
+                "kind": "Accessor",
+                "name": "Get",
+                "printedName": "Get()",
+                "children": [
+                  {
+                    "kind": "TypeNominal",
+                    "name": "String",
+                    "printedName": "Swift.String",
+                    "usr": "s:SS"
+                  }
+                ],
+                "declKind": "Accessor",
+                "usr": "s:8SpinMyGP0A12RewardResultV7iconUrlSSvg",
+                "mangledName": "$s8SpinMyGP0A12RewardResultV7iconUrlSSvg",
+                "moduleName": "SpinMyGP",
+                "implicit": true,
+                "accessorKind": "get"
+              }
+            ]
+          }
+        ],
+        "declKind": "Struct",
+        "usr": "s:8SpinMyGP0A12RewardResultV",
+        "mangledName": "$s8SpinMyGP0A12RewardResultV",
+        "moduleName": "SpinMyGP",
+        "declAttributes": [
+          "AccessControl",
+          "RawDocComment"
+        ],
+        "conformances": [
+          {
+            "kind": "Conformance",
+            "name": "Copyable",
+            "printedName": "Copyable",
+            "usr": "s:s8CopyableP",
+            "mangledName": "$ss8CopyableP"
+          },
+          {
+            "kind": "Conformance",
+            "name": "Escapable",
+            "printedName": "Escapable",
+            "usr": "s:s9EscapableP",
+            "mangledName": "$ss9EscapableP"
+          }
+        ]
+      },
+      {
+        "kind": "TypeDecl",
         "name": "SpinMyGPEvent",
         "printedName": "SpinMyGPEvent",
         "children": [
@@ -1089,12 +1692,12 @@
               {
                 "kind": "TypeFunc",
                 "name": "Function",
-                "printedName": "(SpinMyGP.SpinMyGPEvent.Type) -> (Swift.String, Swift.String) -> SpinMyGP.SpinMyGPEvent",
+                "printedName": "(SpinMyGP.SpinMyGPEvent.Type) -> (SpinMyGP.SpinRewardResult) -> SpinMyGP.SpinMyGPEvent",
                 "children": [
                   {
                     "kind": "TypeFunc",
                     "name": "Function",
-                    "printedName": "(Swift.String, Swift.String) -> SpinMyGP.SpinMyGPEvent",
+                    "printedName": "(SpinMyGP.SpinRewardResult) -> SpinMyGP.SpinMyGPEvent",
                     "children": [
                       {
                         "kind": "TypeNominal",
@@ -1104,22 +1707,9 @@
                       },
                       {
                         "kind": "TypeNominal",
-                        "name": "Tuple",
-                        "printedName": "(rewardName: Swift.String, segmentId: Swift.String)",
-                        "children": [
-                          {
-                            "kind": "TypeNominal",
-                            "name": "String",
-                            "printedName": "Swift.String",
-                            "usr": "s:SS"
-                          },
-                          {
-                            "kind": "TypeNominal",
-                            "name": "String",
-                            "printedName": "Swift.String",
-                            "usr": "s:SS"
-                          }
-                        ]
+                        "name": "SpinRewardResult",
+                        "printedName": "SpinMyGP.SpinRewardResult",
+                        "usr": "s:8SpinMyGP0A12RewardResultV"
                       }
                     ]
                   },
@@ -1140,8 +1730,8 @@
               }
             ],
             "declKind": "EnumElement",
-            "usr": "s:8SpinMyGP0aB7GPEventO10spinResultyACSS_SStcACmF",
-            "mangledName": "$s8SpinMyGP0aB7GPEventO10spinResultyACSS_SStcACmF",
+            "usr": "s:8SpinMyGP0aB7GPEventO10spinResultyAcA0a6RewardF0VcACmF",
+            "mangledName": "$s8SpinMyGP0aB7GPEventO10spinResultyAcA0a6RewardF0VcACmF",
             "moduleName": "SpinMyGP",
             "declAttributes": [
               "RawDocComment"
@@ -1682,8 +2272,36 @@
           },
           {
             "kind": "Function",
+            "name": "setEnvironment",
+            "printedName": "setEnvironment(_:)",
+            "children": [
+              {
+                "kind": "TypeNominal",
+                "name": "Void",
+                "printedName": "()"
+              },
+              {
+                "kind": "TypeNominal",
+                "name": "SpinMyGPEnvironment",
+                "printedName": "SpinMyGP.SpinMyGPEnvironment",
+                "usr": "s:8SpinMyGP0aB13GPEnvironmentO"
+              }
+            ],
+            "declKind": "Func",
+            "usr": "s:8SpinMyGP0aB9GPManagerC14setEnvironmentyyAA0aB13GPEnvironmentOF",
+            "mangledName": "$s8SpinMyGP0aB9GPManagerC14setEnvironmentyyAA0aB13GPEnvironmentOF",
+            "moduleName": "SpinMyGP",
+            "declAttributes": [
+              "Final",
+              "AccessControl",
+              "RawDocComment"
+            ],
+            "funcSelfKind": "NonMutating"
+          },
+          {
+            "kind": "Function",
             "name": "start",
-            "printedName": "start(token:from:)",
+            "printedName": "start(token:from:initialTab:)",
             "children": [
               {
                 "kind": "TypeNominal",
@@ -1701,11 +2319,18 @@
                 "name": "UIViewController",
                 "printedName": "UIKit.UIViewController",
                 "usr": "c:objc(cs)UIViewController"
+              },
+              {
+                "kind": "TypeNominal",
+                "name": "Int",
+                "printedName": "Swift.Int",
+                "hasDefaultArg": true,
+                "usr": "s:Si"
               }
             ],
             "declKind": "Func",
-            "usr": "s:8SpinMyGP0aB9GPManagerC5start5token4fromySS_So16UIViewControllerCtF",
-            "mangledName": "$s8SpinMyGP0aB9GPManagerC5start5token4fromySS_So16UIViewControllerCtF",
+            "usr": "s:8SpinMyGP0aB9GPManagerC5start5token4from10initialTabySS_So16UIViewControllerCSitF",
+            "mangledName": "$s8SpinMyGP0aB9GPManagerC5start5token4from10initialTabySS_So16UIViewControllerCSitF",
             "moduleName": "SpinMyGP",
             "declAttributes": [
               "Final",
@@ -2044,6 +2669,48 @@
       "offset": 272,
       "length": 2,
       "value": "[]"
+    },
+    {
+      "filePath": "\/Users\/mah\/Documents\/Win\/Spin_MyGP\/SpinMyGP-iOS\/spinmygp-ios\/SpinMyGP\/SpinMyGP\/Helper\/BottomSheetPresentation.swift",
+      "kind": "IntegerLiteral",
+      "offset": 451,
+      "length": 1,
+      "value": "0"
+    },
+    {
+      "filePath": "\/Users\/mah\/Documents\/Win\/Spin_MyGP\/SpinMyGP-iOS\/spinmygp-ios\/SpinMyGP\/SpinMyGP\/Helper\/BottomSheetPresentation.swift",
+      "kind": "FloatLiteral",
+      "offset": 585,
+      "length": 3,
+      "value": "0.8"
+    },
+    {
+      "filePath": "\/Users\/mah\/Documents\/Win\/Spin_MyGP\/SpinMyGP-iOS\/spinmygp-ios\/SpinMyGP\/SpinMyGP\/Helper\/BottomSheetPresentation.swift",
+      "kind": "IntegerLiteral",
+      "offset": 622,
+      "length": 2,
+      "value": "24"
+    },
+    {
+      "filePath": "\/Users\/mah\/Documents\/Win\/Spin_MyGP\/SpinMyGP-iOS\/spinmygp-ios\/SpinMyGP\/SpinMyGP\/Helper\/BottomSheetPresentation.swift",
+      "kind": "IntegerLiteral",
+      "offset": 1454,
+      "length": 1,
+      "value": "0"
+    },
+    {
+      "filePath": "\/Users\/mah\/Documents\/Win\/Spin_MyGP\/SpinMyGP-iOS\/spinmygp-ios\/SpinMyGP\/SpinMyGP\/Helper\/BottomSheetPresentation.swift",
+      "kind": "FloatLiteral",
+      "offset": 7149,
+      "length": 3,
+      "value": "0.8"
+    },
+    {
+      "filePath": "\/Users\/mah\/Documents\/Win\/Spin_MyGP\/SpinMyGP-iOS\/spinmygp-ios\/SpinMyGP\/SpinMyGP\/Helper\/BottomSheetPresentation.swift",
+      "kind": "IntegerLiteral",
+      "offset": 7178,
+      "length": 2,
+      "value": "24"
     },
     {
       "filePath": "\/Users\/mah\/Documents\/Win\/Spin_MyGP\/SpinMyGP-iOS\/spinmygp-ios\/SpinMyGP\/SpinMyGP\/Helper\/PrimaryActionButton.swift",
@@ -2690,13 +3357,6 @@
       "value": "\"\""
     },
     {
-      "filePath": "\/Users\/mah\/Documents\/Win\/Spin_MyGP\/SpinMyGP-iOS\/spinmygp-ios\/SpinMyGP\/SpinMyGP\/Network\/APIEndpoint.swift",
-      "kind": "StringLiteral",
-      "offset": 237,
-      "length": 29,
-      "value": "\"https:\/\/gpspin.win2gain.com\""
-    },
-    {
       "filePath": "\/Users\/mah\/Documents\/Win\/Spin_MyGP\/SpinMyGP-iOS\/spinmygp-ios\/SpinMyGP\/SpinMyGP\/Network\/SpinService.swift",
       "kind": "StringLiteral",
       "offset": 472,
@@ -3321,8 +3981,15 @@
     },
     {
       "filePath": "\/Users\/mah\/Documents\/Win\/Spin_MyGP\/SpinMyGP-iOS\/spinmygp-ios\/SpinMyGP\/SpinMyGP\/Spin\/SpinExperienceViewController.swift",
+      "kind": "IntegerLiteral",
+      "offset": 2460,
+      "length": 1,
+      "value": "0"
+    },
+    {
+      "filePath": "\/Users\/mah\/Documents\/Win\/Spin_MyGP\/SpinMyGP-iOS\/spinmygp-ios\/SpinMyGP\/SpinMyGP\/Spin\/SpinExperienceViewController.swift",
       "kind": "BooleanLiteral",
-      "offset": 9097,
+      "offset": 9678,
       "length": 4,
       "value": "true"
     },
@@ -3457,12 +4124,26 @@
       "kind": "StringLiteral",
       "offset": 5587,
       "length": 9,
-      "value": "\"UNKNOWN\""
+      "value": "\"VOUCHER\""
     },
     {
       "filePath": "\/Users\/mah\/Documents\/Win\/Spin_MyGP\/SpinMyGP-iOS\/spinmygp-ios\/SpinMyGP\/SpinMyGP\/Spin\/SpinWheelModels.swift",
       "kind": "StringLiteral",
       "offset": 5617,
+      "length": 5,
+      "value": "\"SMS\""
+    },
+    {
+      "filePath": "\/Users\/mah\/Documents\/Win\/Spin_MyGP\/SpinMyGP-iOS\/spinmygp-ios\/SpinMyGP\/SpinMyGP\/Spin\/SpinWheelModels.swift",
+      "kind": "StringLiteral",
+      "offset": 5643,
+      "length": 9,
+      "value": "\"UNKNOWN\""
+    },
+    {
+      "filePath": "\/Users\/mah\/Documents\/Win\/Spin_MyGP\/SpinMyGP-iOS\/spinmygp-ios\/SpinMyGP\/SpinMyGP\/Spin\/SpinWheelModels.swift",
+      "kind": "StringLiteral",
+      "offset": 5673,
       "length": 9,
       "value": "\"NOTHING\""
     },
@@ -4680,329 +5361,329 @@
     {
       "filePath": "\/Users\/mah\/Documents\/Win\/Spin_MyGP\/SpinMyGP-iOS\/spinmygp-ios\/SpinMyGP\/SpinMyGP\/Spin\/SpinWheelViewController.swift",
       "kind": "StringLiteral",
-      "offset": 737,
+      "offset": 731,
       "length": 16,
       "value": "\"spinwheel_logo\""
     },
     {
       "filePath": "\/Users\/mah\/Documents\/Win\/Spin_MyGP\/SpinMyGP-iOS\/spinmygp-ios\/SpinMyGP\/SpinMyGP\/Spin\/SpinWheelViewController.swift",
       "kind": "StringLiteral",
-      "offset": 1015,
+      "offset": 1009,
       "length": 10,
       "value": "\"Spinning\""
     },
     {
       "filePath": "\/Users\/mah\/Documents\/Win\/Spin_MyGP\/SpinMyGP-iOS\/spinmygp-ios\/SpinMyGP\/SpinMyGP\/Spin\/SpinWheelViewController.swift",
       "kind": "IntegerLiteral",
-      "offset": 1078,
+      "offset": 1072,
       "length": 2,
       "value": "52"
     },
     {
       "filePath": "\/Users\/mah\/Documents\/Win\/Spin_MyGP\/SpinMyGP-iOS\/spinmygp-ios\/SpinMyGP\/SpinMyGP\/Spin\/SpinWheelViewController.swift",
       "kind": "BooleanLiteral",
-      "offset": 1178,
+      "offset": 1172,
       "length": 4,
       "value": "true"
     },
     {
       "filePath": "\/Users\/mah\/Documents\/Win\/Spin_MyGP\/SpinMyGP-iOS\/spinmygp-ios\/SpinMyGP\/SpinMyGP\/Spin\/SpinWheelViewController.swift",
       "kind": "StringLiteral",
-      "offset": 1519,
+      "offset": 1513,
       "length": 9,
       "value": "\"#190A4F\""
     },
     {
       "filePath": "\/Users\/mah\/Documents\/Win\/Spin_MyGP\/SpinMyGP-iOS\/spinmygp-ios\/SpinMyGP\/SpinMyGP\/Spin\/SpinWheelViewController.swift",
       "kind": "FloatLiteral",
-      "offset": 1549,
+      "offset": 1543,
       "length": 3,
       "value": "0.5"
     },
     {
       "filePath": "\/Users\/mah\/Documents\/Win\/Spin_MyGP\/SpinMyGP-iOS\/spinmygp-ios\/SpinMyGP\/SpinMyGP\/Spin\/SpinWheelViewController.swift",
       "kind": "BooleanLiteral",
-      "offset": 1586,
+      "offset": 1580,
       "length": 4,
       "value": "true"
     },
     {
       "filePath": "\/Users\/mah\/Documents\/Win\/Spin_MyGP\/SpinMyGP-iOS\/spinmygp-ios\/SpinMyGP\/SpinMyGP\/Spin\/SpinWheelViewController.swift",
       "kind": "StringLiteral",
-      "offset": 2010,
+      "offset": 2004,
       "length": 13,
       "value": "\"Spin to Win\""
     },
     {
       "filePath": "\/Users\/mah\/Documents\/Win\/Spin_MyGP\/SpinMyGP-iOS\/spinmygp-ios\/SpinMyGP\/SpinMyGP\/Spin\/SpinWheelViewController.swift",
       "kind": "IntegerLiteral",
-      "offset": 2047,
+      "offset": 2041,
       "length": 2,
       "value": "24"
     },
     {
       "filePath": "\/Users\/mah\/Documents\/Win\/Spin_MyGP\/SpinMyGP-iOS\/spinmygp-ios\/SpinMyGP\/SpinMyGP\/Spin\/SpinWheelViewController.swift",
       "kind": "StringLiteral",
-      "offset": 2144,
+      "offset": 2138,
       "length": 9,
       "value": "\"#48E0FB\""
     },
     {
       "filePath": "\/Users\/mah\/Documents\/Win\/Spin_MyGP\/SpinMyGP-iOS\/spinmygp-ios\/SpinMyGP\/SpinMyGP\/Spin\/SpinWheelViewController.swift",
       "kind": "StringLiteral",
-      "offset": 2185,
+      "offset": 2179,
       "length": 9,
       "value": "\"#276EEE\""
     },
     {
       "filePath": "\/Users\/mah\/Documents\/Win\/Spin_MyGP\/SpinMyGP-iOS\/spinmygp-ios\/SpinMyGP\/SpinMyGP\/Spin\/SpinWheelViewController.swift",
       "kind": "StringLiteral",
-      "offset": 2226,
+      "offset": 2220,
       "length": 9,
       "value": "\"#3131D2\""
     },
     {
       "filePath": "\/Users\/mah\/Documents\/Win\/Spin_MyGP\/SpinMyGP-iOS\/spinmygp-ios\/SpinMyGP\/SpinMyGP\/Spin\/SpinWheelViewController.swift",
       "kind": "StringLiteral",
-      "offset": 2267,
+      "offset": 2261,
       "length": 9,
       "value": "\"#1354E0\""
     },
     {
       "filePath": "\/Users\/mah\/Documents\/Win\/Spin_MyGP\/SpinMyGP-iOS\/spinmygp-ios\/SpinMyGP\/SpinMyGP\/Spin\/SpinWheelViewController.swift",
       "kind": "BooleanLiteral",
-      "offset": 2519,
+      "offset": 2513,
       "length": 4,
       "value": "true"
     },
     {
       "filePath": "\/Users\/mah\/Documents\/Win\/Spin_MyGP\/SpinMyGP-iOS\/spinmygp-ios\/SpinMyGP\/SpinMyGP\/Spin\/SpinWheelViewController.swift",
       "kind": "FloatLiteral",
-      "offset": 2724,
+      "offset": 2718,
       "length": 3,
       "value": "0.4"
     },
     {
       "filePath": "\/Users\/mah\/Documents\/Win\/Spin_MyGP\/SpinMyGP-iOS\/spinmygp-ios\/SpinMyGP\/SpinMyGP\/Spin\/SpinWheelViewController.swift",
       "kind": "IntegerLiteral",
-      "offset": 2747,
+      "offset": 2741,
       "length": 1,
       "value": "0"
     },
     {
       "filePath": "\/Users\/mah\/Documents\/Win\/Spin_MyGP\/SpinMyGP-iOS\/spinmygp-ios\/SpinMyGP\/SpinMyGP\/Spin\/SpinWheelViewController.swift",
       "kind": "BooleanLiteral",
-      "offset": 3058,
+      "offset": 3052,
       "length": 4,
       "value": "true"
     },
     {
       "filePath": "\/Users\/mah\/Documents\/Win\/Spin_MyGP\/SpinMyGP-iOS\/spinmygp-ios\/SpinMyGP\/SpinMyGP\/Spin\/SpinWheelViewController.swift",
       "kind": "IntegerLiteral",
-      "offset": 3276,
+      "offset": 3270,
       "length": 2,
       "value": "16"
     },
     {
       "filePath": "\/Users\/mah\/Documents\/Win\/Spin_MyGP\/SpinMyGP-iOS\/spinmygp-ios\/SpinMyGP\/SpinMyGP\/Spin\/SpinWheelViewController.swift",
       "kind": "FloatLiteral",
-      "offset": 3332,
+      "offset": 3326,
       "length": 4,
       "value": "0.85"
     },
     {
       "filePath": "\/Users\/mah\/Documents\/Win\/Spin_MyGP\/SpinMyGP-iOS\/spinmygp-ios\/SpinMyGP\/SpinMyGP\/Spin\/SpinWheelViewController.swift",
       "kind": "IntegerLiteral",
-      "offset": 3406,
+      "offset": 3400,
       "length": 1,
       "value": "0"
     },
     {
       "filePath": "\/Users\/mah\/Documents\/Win\/Spin_MyGP\/SpinMyGP-iOS\/spinmygp-ios\/SpinMyGP\/SpinMyGP\/Spin\/SpinWheelViewController.swift",
       "kind": "BooleanLiteral",
-      "offset": 3548,
+      "offset": 3542,
       "length": 4,
       "value": "true"
     },
     {
       "filePath": "\/Users\/mah\/Documents\/Win\/Spin_MyGP\/SpinMyGP-iOS\/spinmygp-ios\/SpinMyGP\/SpinMyGP\/Spin\/SpinWheelViewController.swift",
       "kind": "StringLiteral",
-      "offset": 3642,
+      "offset": 3636,
       "length": 26,
       "value": "\"exclamationmark.triangle\""
     },
     {
       "filePath": "\/Users\/mah\/Documents\/Win\/Spin_MyGP\/SpinMyGP-iOS\/spinmygp-ios\/SpinMyGP\/SpinMyGP\/Spin\/SpinWheelViewController.swift",
       "kind": "StringLiteral",
-      "offset": 4235,
+      "offset": 4229,
       "length": 11,
       "value": "\"Try Again\""
     },
     {
       "filePath": "\/Users\/mah\/Documents\/Win\/Spin_MyGP\/SpinMyGP-iOS\/spinmygp-ios\/SpinMyGP\/SpinMyGP\/Spin\/SpinWheelViewController.swift",
       "kind": "StringLiteral",
-      "offset": 4293,
+      "offset": 4287,
       "length": 9,
       "value": "\"#48E0FB\""
     },
     {
       "filePath": "\/Users\/mah\/Documents\/Win\/Spin_MyGP\/SpinMyGP-iOS\/spinmygp-ios\/SpinMyGP\/SpinMyGP\/Spin\/SpinWheelViewController.swift",
       "kind": "StringLiteral",
-      "offset": 4330,
+      "offset": 4324,
       "length": 9,
       "value": "\"#276EEE\""
     },
     {
       "filePath": "\/Users\/mah\/Documents\/Win\/Spin_MyGP\/SpinMyGP-iOS\/spinmygp-ios\/SpinMyGP\/SpinMyGP\/Spin\/SpinWheelViewController.swift",
       "kind": "StringLiteral",
-      "offset": 4367,
+      "offset": 4361,
       "length": 9,
       "value": "\"#3131D2\""
     },
     {
       "filePath": "\/Users\/mah\/Documents\/Win\/Spin_MyGP\/SpinMyGP-iOS\/spinmygp-ios\/SpinMyGP\/SpinMyGP\/Spin\/SpinWheelViewController.swift",
       "kind": "StringLiteral",
-      "offset": 4404,
+      "offset": 4398,
       "length": 9,
       "value": "\"#1354E0\""
     },
     {
       "filePath": "\/Users\/mah\/Documents\/Win\/Spin_MyGP\/SpinMyGP-iOS\/spinmygp-ios\/SpinMyGP\/SpinMyGP\/Spin\/SpinWheelViewController.swift",
       "kind": "StringLiteral",
-      "offset": 4477,
+      "offset": 4471,
       "length": 9,
       "value": "\"#1354E0\""
     },
     {
       "filePath": "\/Users\/mah\/Documents\/Win\/Spin_MyGP\/SpinMyGP-iOS\/spinmygp-ios\/SpinMyGP\/SpinMyGP\/Spin\/SpinWheelViewController.swift",
       "kind": "IntegerLiteral",
-      "offset": 4529,
+      "offset": 4523,
       "length": 2,
       "value": "22"
     },
     {
       "filePath": "\/Users\/mah\/Documents\/Win\/Spin_MyGP\/SpinMyGP-iOS\/spinmygp-ios\/SpinMyGP\/SpinMyGP\/Spin\/SpinWheelViewController.swift",
       "kind": "IntegerLiteral",
-      "offset": 4884,
+      "offset": 4878,
       "length": 2,
       "value": "16"
     },
     {
       "filePath": "\/Users\/mah\/Documents\/Win\/Spin_MyGP\/SpinMyGP-iOS\/spinmygp-ios\/SpinMyGP\/SpinMyGP\/Spin\/SpinWheelViewController.swift",
       "kind": "IntegerLiteral",
-      "offset": 5045,
+      "offset": 5039,
       "length": 2,
       "value": "44"
     },
     {
       "filePath": "\/Users\/mah\/Documents\/Win\/Spin_MyGP\/SpinMyGP-iOS\/spinmygp-ios\/SpinMyGP\/SpinMyGP\/Spin\/SpinWheelViewController.swift",
       "kind": "IntegerLiteral",
-      "offset": 5245,
+      "offset": 5239,
       "length": 2,
       "value": "16"
     },
     {
       "filePath": "\/Users\/mah\/Documents\/Win\/Spin_MyGP\/SpinMyGP-iOS\/spinmygp-ios\/SpinMyGP\/SpinMyGP\/Spin\/SpinWheelViewController.swift",
       "kind": "IntegerLiteral",
-      "offset": 5306,
+      "offset": 5300,
       "length": 2,
       "value": "24"
     },
     {
       "filePath": "\/Users\/mah\/Documents\/Win\/Spin_MyGP\/SpinMyGP-iOS\/spinmygp-ios\/SpinMyGP\/SpinMyGP\/Spin\/SpinWheelViewController.swift",
       "kind": "IntegerLiteral",
-      "offset": 5433,
+      "offset": 5427,
       "length": 3,
       "value": "160"
     },
     {
       "filePath": "\/Users\/mah\/Documents\/Win\/Spin_MyGP\/SpinMyGP-iOS\/spinmygp-ios\/SpinMyGP\/SpinMyGP\/Spin\/SpinWheelViewController.swift",
       "kind": "IntegerLiteral",
-      "offset": 5468,
+      "offset": 5462,
       "length": 2,
       "value": "44"
     },
     {
       "filePath": "\/Users\/mah\/Documents\/Win\/Spin_MyGP\/SpinMyGP-iOS\/spinmygp-ios\/SpinMyGP\/SpinMyGP\/Spin\/SpinWheelViewController.swift",
       "kind": "IntegerLiteral",
-      "offset": 5707,
+      "offset": 5701,
       "length": 1,
       "value": "0"
     },
     {
       "filePath": "\/Users\/mah\/Documents\/Win\/Spin_MyGP\/SpinMyGP-iOS\/spinmygp-ios\/SpinMyGP\/SpinMyGP\/Spin\/SpinWheelViewController.swift",
       "kind": "IntegerLiteral",
-      "offset": 19521,
+      "offset": 20522,
       "length": 2,
       "value": "23"
     },
     {
       "filePath": "\/Users\/mah\/Documents\/Win\/Spin_MyGP\/SpinMyGP-iOS\/spinmygp-ios\/SpinMyGP\/SpinMyGP\/Spin\/SpinWheelViewController.swift",
       "kind": "IntegerLiteral",
-      "offset": 19526,
+      "offset": 20527,
       "length": 4,
       "value": "3600"
     },
     {
       "filePath": "\/Users\/mah\/Documents\/Win\/Spin_MyGP\/SpinMyGP-iOS\/spinmygp-ios\/SpinMyGP\/SpinMyGP\/Spin\/SpinWheelViewController.swift",
       "kind": "IntegerLiteral",
-      "offset": 19533,
+      "offset": 20534,
       "length": 2,
       "value": "59"
     },
     {
       "filePath": "\/Users\/mah\/Documents\/Win\/Spin_MyGP\/SpinMyGP-iOS\/spinmygp-ios\/SpinMyGP\/SpinMyGP\/Spin\/SpinWheelViewController.swift",
       "kind": "IntegerLiteral",
-      "offset": 19538,
+      "offset": 20539,
       "length": 2,
       "value": "60"
     },
     {
       "filePath": "\/Users\/mah\/Documents\/Win\/Spin_MyGP\/SpinMyGP-iOS\/spinmygp-ios\/SpinMyGP\/SpinMyGP\/Spin\/SpinWheelViewController.swift",
       "kind": "IntegerLiteral",
-      "offset": 19543,
+      "offset": 20544,
       "length": 2,
       "value": "59"
     },
     {
       "filePath": "\/Users\/mah\/Documents\/Win\/Spin_MyGP\/SpinMyGP-iOS\/spinmygp-ios\/SpinMyGP\/SpinMyGP\/Spin\/SpinWheelViewController.swift",
       "kind": "IntegerLiteral",
-      "offset": 20971,
+      "offset": 21972,
       "length": 2,
       "value": "23"
     },
     {
       "filePath": "\/Users\/mah\/Documents\/Win\/Spin_MyGP\/SpinMyGP-iOS\/spinmygp-ios\/SpinMyGP\/SpinMyGP\/Spin\/SpinWheelViewController.swift",
       "kind": "IntegerLiteral",
-      "offset": 20976,
+      "offset": 21977,
       "length": 4,
       "value": "3600"
     },
     {
       "filePath": "\/Users\/mah\/Documents\/Win\/Spin_MyGP\/SpinMyGP-iOS\/spinmygp-ios\/SpinMyGP\/SpinMyGP\/Spin\/SpinWheelViewController.swift",
       "kind": "IntegerLiteral",
-      "offset": 20983,
+      "offset": 21984,
       "length": 2,
       "value": "59"
     },
     {
       "filePath": "\/Users\/mah\/Documents\/Win\/Spin_MyGP\/SpinMyGP-iOS\/spinmygp-ios\/SpinMyGP\/SpinMyGP\/Spin\/SpinWheelViewController.swift",
       "kind": "IntegerLiteral",
-      "offset": 20988,
+      "offset": 21989,
       "length": 2,
       "value": "60"
     },
     {
       "filePath": "\/Users\/mah\/Documents\/Win\/Spin_MyGP\/SpinMyGP-iOS\/spinmygp-ios\/SpinMyGP\/SpinMyGP\/Spin\/SpinWheelViewController.swift",
       "kind": "IntegerLiteral",
-      "offset": 20993,
+      "offset": 21994,
       "length": 2,
       "value": "59"
     },
     {
       "filePath": "\/Users\/mah\/Documents\/Win\/Spin_MyGP\/SpinMyGP-iOS\/spinmygp-ios\/SpinMyGP\/SpinMyGP\/Spin\/SpinWheelViewController.swift",
       "kind": "StringLiteral",
-      "offset": 21463,
+      "offset": 22464,
       "length": 26,
       "value": "\"Spin Wheel - Full Screen\""
     },
@@ -5794,6 +6475,13 @@
       "filePath": "\/Users\/mah\/Documents\/Win\/Spin_MyGP\/SpinMyGP-iOS\/spinmygp-ios\/SpinMyGP\/SpinMyGP\/Spin Rewards\/TopTabBar.swift",
       "kind": "IntegerLiteral",
       "offset": 1079,
+      "length": 1,
+      "value": "0"
+    },
+    {
+      "filePath": "\/Users\/mah\/Documents\/Win\/Spin_MyGP\/SpinMyGP-iOS\/spinmygp-ios\/SpinMyGP\/SpinMyGP\/SpinMyGPManager.swift",
+      "kind": "IntegerLiteral",
+      "offset": 957,
       "length": 1,
       "value": "0"
     },
