@@ -20,6 +20,8 @@ public enum RewardType : Swift.String {
   case internet
   case gpPoints
   case talktime
+  case voucher
+  case sms
   case unknown
   case nothing
   public init?(rawValue: Swift.String)
@@ -36,10 +38,27 @@ public enum RewardType : Swift.String {
 
 
 
+public enum SpinMyGPEnvironment {
+  case production
+  case dev
+  public static func == (a: SpinMyGP.SpinMyGPEnvironment, b: SpinMyGP.SpinMyGPEnvironment) -> Swift.Bool
+  public func hash(into hasher: inout Swift.Hasher)
+  public var hashValue: Swift.Int {
+    get
+  }
+}
+public struct SpinRewardResult {
+  public let rewardName: Swift.String
+  public let segmentId: Swift.String
+  public let rewardType: SpinMyGP.RewardType
+  public let code: Swift.String
+  public let sliceLabel: Swift.String
+  public let iconUrl: Swift.String
+}
 public enum SpinMyGPEvent {
   case segmentTapped(index: Swift.Int, title: Swift.String)
   case spinButtonTapped
-  case spinResult(rewardName: Swift.String, segmentId: Swift.String)
+  case spinResult(SpinMyGP.SpinRewardResult)
   case notifyMeTapped
   case notificationEnabled
   case soundButtonTapped
@@ -56,10 +75,13 @@ extension SpinMyGP.SpinMyGPDelegate {
 @_hasMissingDesignatedInitializers final public class SpinMyGPManager {
   public static let shared: SpinMyGP.SpinMyGPManager
   weak final public var delegate: (any SpinMyGP.SpinMyGPDelegate)?
-  final public func start(token: Swift.String, from viewController: UIKit.UIViewController)
+  final public func setEnvironment(_ environment: SpinMyGP.SpinMyGPEnvironment)
+  final public func start(token: Swift.String, from viewController: UIKit.UIViewController, initialTab: Swift.Int = 0)
   final public func refreshToken(_ token: Swift.String)
   @objc deinit
 }
 extension SpinMyGP.RewardType : Swift.Equatable {}
 extension SpinMyGP.RewardType : Swift.Hashable {}
 extension SpinMyGP.RewardType : Swift.RawRepresentable {}
+extension SpinMyGP.SpinMyGPEnvironment : Swift.Equatable {}
+extension SpinMyGP.SpinMyGPEnvironment : Swift.Hashable {}
