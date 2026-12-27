@@ -25,7 +25,7 @@
 
 SpinMyGP is an iOS SDK that allows applications to integrate the Spin to Win experience. It provides a simple interface to launch the experience, receive user interaction callbacks, handle spin results, and manage token expiration.
 
-**Current Version:** `1.0.2`
+**Current Version:** `1.1.0`
 
 ## ✨ Features
 
@@ -80,12 +80,13 @@ import UIKit
 import SpinMyGP
 ```
 
-### Step 2: Configure the Delegate
+### Step 2: Configure the Delegate & Set Environment 
 
 Set the delegate before launching the SDK.
 
 ```swift
 SpinMyGPManager.shared.delegate = self
+SpinMyGPManager.shared.setEnvironment(.production)
 ```
 
 ### Step 3: Set Language
@@ -123,30 +124,34 @@ extension ViewController: SpinMyGPDelegate {
     func spinMyGP(didReceive event: SpinMyGPEvent) {
         switch event {
 
-        case .spinResult(let rewardName, let segmentId):
-            print("Reward: \(rewardName)")
-            print("Segment ID: \(segmentId)")
+        case .spinResult(let reward):
+            debugPrint(reward.rewardName)   // "50 GP Points"
+            debugPrint(reward.rewardType)   // .gpPoints
+            debugPrint(reward.code)         // product code from API
+            debugPrint(reward.sliceLabel)   // short name shown on wheel
+            debugPrint(reward.iconUrl)      // remote icon URL
+            debugPrint(reward.segmentId)
 
         case .spinButtonTapped:
-            print("Spin button tapped")
+            debugPrint("Spin button tapped")
 
         case .notifyMeTapped:
-            print("Notify Me tapped")
+            debugPrint("Notify Me tapped")
 
         case .notificationEnabled:
-            print("Notifications enabled")
+            debugPrint("Notifications enabled")
 
         case .soundButtonTapped:
-            print("Sound setting changed")
+            debugPrint("Sound setting changed")
 
         case .segmentTapped(let index, let title):
-            print("Selected tab: \(title), index: \(index)")
+            debugPrint("Selected tab: \(title), index: \(index)")
 
         case .viewDetailsTapped(let rewardType):
-            print("View Details: \(rewardType)")
+            debugPrint("View Details: \(rewardType)")
 
         case .dismissed:
-            print("SpinMyGP dismissed")
+            debugPrint("SpinMyGP dismissed")
         }
     }
 }
@@ -156,7 +161,7 @@ extension ViewController: SpinMyGPDelegate {
 
 | Event | Description |
 |---|---|
-| `spinResult` | Returns the reward name and segment ID |
+| `spinResult` | Returns the reward details |
 | `spinButtonTapped` | Spin button interaction |
 | `notifyMeTapped` | Notify Me interaction |
 | `notificationEnabled` | Notification enabled |
