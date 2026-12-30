@@ -6,51 +6,55 @@
 	<dict>
 		<key>Assets.car</key>
 		<data>
-		sZY763C2SdpgEW6GXHPN+EyzxY0=
+		5en5Un5R5kaosNKUEfrsRprDROs=
 		</data>
 		<key>Info.plist</key>
 		<data>
 		AJ2feN0dFat4lXUKBvu65LFaSuM=
 		</data>
+		<key>KohinoorBangla.ttc</key>
+		<data>
+		HToiRYiapD4lhjPUdirr70bawwA=
+		</data>
 		<key>Modules/SpinMyGP.swiftmodule/arm64-apple-ios-simulator.abi.json</key>
 		<data>
-		s2+36AyL2OVvdoiKd6q8ouGS/PQ=
+		QBLl/nrWlZjCmcC3iMMEr6IZ8fw=
 		</data>
 		<key>Modules/SpinMyGP.swiftmodule/arm64-apple-ios-simulator.private.swiftinterface</key>
 		<data>
-		x6CHdasuyoXtakKXmzgSbZ6ivy0=
+		MtrR7751Pgo6hBAZhfuA61p1AW4=
 		</data>
 		<key>Modules/SpinMyGP.swiftmodule/arm64-apple-ios-simulator.swiftdoc</key>
 		<data>
-		5IfROsiMeBARPxQIDd5o5DFvsd8=
+		yLHUoteSgBuEQmNMMFXdsGRF1jA=
 		</data>
 		<key>Modules/SpinMyGP.swiftmodule/arm64-apple-ios-simulator.swiftinterface</key>
 		<data>
-		x6CHdasuyoXtakKXmzgSbZ6ivy0=
+		MtrR7751Pgo6hBAZhfuA61p1AW4=
 		</data>
 		<key>Modules/SpinMyGP.swiftmodule/arm64-apple-ios-simulator.swiftmodule</key>
 		<data>
-		sZazjk8/7PMrJLQhbFKwWuWtKOE=
+		dBE7AeR1WkE7bVMq4e2zOa2qy5g=
 		</data>
 		<key>Modules/SpinMyGP.swiftmodule/x86_64-apple-ios-simulator.abi.json</key>
 		<data>
-		s2+36AyL2OVvdoiKd6q8ouGS/PQ=
+		QBLl/nrWlZjCmcC3iMMEr6IZ8fw=
 		</data>
 		<key>Modules/SpinMyGP.swiftmodule/x86_64-apple-ios-simulator.private.swiftinterface</key>
 		<data>
-		WbSVPdLIvqbSOhiXdnuQ9yi63pw=
+		XyZOf6eCHWK56tYf1PmCX3MolVE=
 		</data>
 		<key>Modules/SpinMyGP.swiftmodule/x86_64-apple-ios-simulator.swiftdoc</key>
 		<data>
-		e02uisDPmoiA1b58hEfFuW/P+4g=
+		75YsuDRSMNPbIEew8ge/qFS8foY=
 		</data>
 		<key>Modules/SpinMyGP.swiftmodule/x86_64-apple-ios-simulator.swiftinterface</key>
 		<data>
-		WbSVPdLIvqbSOhiXdnuQ9yi63pw=
+		XyZOf6eCHWK56tYf1PmCX3MolVE=
 		</data>
 		<key>Modules/SpinMyGP.swiftmodule/x86_64-apple-ios-simulator.swiftmodule</key>
 		<data>
-		DXrLWs4iRAgotMtb0ZSAAwHfAqw=
+		6GppPgI226VdXBrMS28OpStNwCo=
 		</data>
 		<key>Roboto-Bold.ttf</key>
 		<data>
@@ -91,77 +95,84 @@
 		<dict>
 			<key>hash2</key>
 			<data>
-			9B84wxEvON05pCDF7y3+d+pHnMrbBf8uXFjGNRijxzg=
+			500okhybIBA8Vm0JavMs5Zf4uZdZ54ADR/si85JMMKA=
+			</data>
+		</dict>
+		<key>KohinoorBangla.ttc</key>
+		<dict>
+			<key>hash2</key>
+			<data>
+			sk4Fr3Y0ZYRnhlcD10HOL7Gcj9/312PqaaH0E6y2pXM=
 			</data>
 		</dict>
 		<key>Modules/SpinMyGP.swiftmodule/arm64-apple-ios-simulator.abi.json</key>
 		<dict>
 			<key>hash2</key>
 			<data>
-			e1XsL5DXjsf8pjBJbYgwzMuM3j9kRpvCXB8U90T1b3k=
+			9qfq5b5Q1wzApqm9U6cr+aiZuPXnFph2HgKP+21jzLA=
 			</data>
 		</dict>
 		<key>Modules/SpinMyGP.swiftmodule/arm64-apple-ios-simulator.private.swiftinterface</key>
 		<dict>
 			<key>hash2</key>
 			<data>
-			BM0xrjvk5QEyk0PETbF4+sF4XPsoUOkPgGKKkwZOrfs=
+			uECIgEtKMa2IgFR0RLaLoSh5hlJ/uWJwxMmkYo5Rzzw=
 			</data>
 		</dict>
 		<key>Modules/SpinMyGP.swiftmodule/arm64-apple-ios-simulator.swiftdoc</key>
 		<dict>
 			<key>hash2</key>
 			<data>
-			pXcevQqxagAQVgqgHMFh19CzKPP0UErdlvfsAZL7az8=
+			AImrOBui9oxYluK26OIdKClqxVJTvkeRe2OLUIv7cMs=
 			</data>
 		</dict>
 		<key>Modules/SpinMyGP.swiftmodule/arm64-apple-ios-simulator.swiftinterface</key>
 		<dict>
 			<key>hash2</key>
 			<data>
-			BM0xrjvk5QEyk0PETbF4+sF4XPsoUOkPgGKKkwZOrfs=
+			uECIgEtKMa2IgFR0RLaLoSh5hlJ/uWJwxMmkYo5Rzzw=
 			</data>
 		</dict>
 		<key>Modules/SpinMyGP.swiftmodule/arm64-apple-ios-simulator.swiftmodule</key>
 		<dict>
 			<key>hash2</key>
 			<data>
-			tH8ssAcZElFUaMrQ5vi/k0+2xEMKVblhTjP2SwI3cEg=
+			5hO96JA/L7T2xdu71VIKuuMiCeC1JNi5tV74tCfeENU=
 			</data>
 		</dict>
 		<key>Modules/SpinMyGP.swiftmodule/x86_64-apple-ios-simulator.abi.json</key>
 		<dict>
 			<key>hash2</key>
 			<data>
-			e1XsL5DXjsf8pjBJbYgwzMuM3j9kRpvCXB8U90T1b3k=
+			9qfq5b5Q1wzApqm9U6cr+aiZuPXnFph2HgKP+21jzLA=
 			</data>
 		</dict>
 		<key>Modules/SpinMyGP.swiftmodule/x86_64-apple-ios-simulator.private.swiftinterface</key>
 		<dict>
 			<key>hash2</key>
 			<data>
-			o6yoIoW7ifUwovQRVhaOWlFpmrUNjhGqVaybvw3rirk=
+			JVh59oWWq6b2buYI1eIqlo2sUWtczT8z6HvZSzdmWQo=
 			</data>
 		</dict>
 		<key>Modules/SpinMyGP.swiftmodule/x86_64-apple-ios-simulator.swiftdoc</key>
 		<dict>
 			<key>hash2</key>
 			<data>
-			vT/G8QZvw7bWJKCRZ03fbDwKtFUz/bb9BUiGsf/sEeo=
+			vqcxQ0XeE5I1n1YMmm5y1WLIKTgXBEmOYx3fEa+xCOU=
 			</data>
 		</dict>
 		<key>Modules/SpinMyGP.swiftmodule/x86_64-apple-ios-simulator.swiftinterface</key>
 		<dict>
 			<key>hash2</key>
 			<data>
-			o6yoIoW7ifUwovQRVhaOWlFpmrUNjhGqVaybvw3rirk=
+			JVh59oWWq6b2buYI1eIqlo2sUWtczT8z6HvZSzdmWQo=
 			</data>
 		</dict>
 		<key>Modules/SpinMyGP.swiftmodule/x86_64-apple-ios-simulator.swiftmodule</key>
 		<dict>
 			<key>hash2</key>
 			<data>
-			ViiMdzaiyUCzctb5KyeHyar28swaJ08fwqR1xr9uVbg=
+			wasih3NGKpT24/7TKCiuhaJ5hhUIXFgZ3axEt7fE+Nc=
 			</data>
 		</dict>
 		<key>Roboto-Bold.ttf</key>

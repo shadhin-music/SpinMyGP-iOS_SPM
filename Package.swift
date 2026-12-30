@@ -41,8 +41,8 @@ let package = Package(
             
                 .binaryTarget(
                     name: "SpinMyGP",
-                    url: "https://github.com/shadhin-music/SpinMyGP-iOS_SPM/releases/download/1.1.0/SpinMyGP.xcframework.zip",
-                    checksum: "85e78185cb4f22e1d34a8559cef01497fd0820bc7ec918b23d001bab355bc923"
+                    url: "https://github.com/shadhin-music/SpinMyGP-iOS_SPM/releases/download/1.1.1/SpinMyGP.xcframework.zip",
+                    checksum: "2c2c897a440fc05a47fecd3b2003f13dff9d951684395a54cfdcc0929ac76a1f"
                 )
             ]
         )
