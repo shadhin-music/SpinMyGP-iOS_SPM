@@ -38,6 +38,15 @@ public enum RewardType : Swift.String {
 
 
 
+public enum SpinMyGPLanguage {
+  case en
+  case bn
+  public static func == (a: SpinMyGP.SpinMyGPLanguage, b: SpinMyGP.SpinMyGPLanguage) -> Swift.Bool
+  public func hash(into hasher: inout Swift.Hasher)
+  public var hashValue: Swift.Int {
+    get
+  }
+}
 public enum SpinMyGPEnvironment {
   case production
   case dev
@@ -59,8 +68,7 @@ public enum SpinMyGPEvent {
   case segmentTapped(index: Swift.Int, title: Swift.String)
   case spinButtonTapped
   case spinResult(SpinMyGP.SpinRewardResult)
-  case notifyMeTapped
-  case notificationEnabled
+  case notificationScheduleRequested
   case soundButtonTapped
   case viewDetailsTapped(rewardType: SpinMyGP.RewardType)
   case dismissed
@@ -69,12 +77,10 @@ public protocol SpinMyGPDelegate : AnyObject {
   func spinMyGP(didReceive event: SpinMyGP.SpinMyGPEvent)
   func spinMyGPTokenExpired()
 }
-extension SpinMyGP.SpinMyGPDelegate {
-  public func spinMyGPTokenExpired()
-}
 @_hasMissingDesignatedInitializers final public class SpinMyGPManager {
   public static let shared: SpinMyGP.SpinMyGPManager
   weak final public var delegate: (any SpinMyGP.SpinMyGPDelegate)?
+  final public func setLanguage(_ language: SpinMyGP.SpinMyGPLanguage)
   final public func setEnvironment(_ environment: SpinMyGP.SpinMyGPEnvironment)
   final public func start(token: Swift.String, from viewController: UIKit.UIViewController, initialTab: Swift.Int = 0)
   final public func refreshToken(_ token: Swift.String)
@@ -83,5 +89,7 @@ extension SpinMyGP.SpinMyGPDelegate {
 extension SpinMyGP.RewardType : Swift.Equatable {}
 extension SpinMyGP.RewardType : Swift.Hashable {}
 extension SpinMyGP.RewardType : Swift.RawRepresentable {}
+extension SpinMyGP.SpinMyGPLanguage : Swift.Equatable {}
+extension SpinMyGP.SpinMyGPLanguage : Swift.Hashable {}
 extension SpinMyGP.SpinMyGPEnvironment : Swift.Equatable {}
 extension SpinMyGP.SpinMyGPEnvironment : Swift.Hashable {}
