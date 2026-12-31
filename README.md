@@ -25,7 +25,7 @@
 
 SpinMyGP is an iOS SDK that allows applications to integrate the Spin to Win experience. It provides a simple interface to launch the experience, receive user interaction callbacks, handle spin results, and manage token expiration.
 
-**Current Version:** `1.1.0`
+**Current Version:** `1.1.1`
 
 ## ✨ Features
 
@@ -135,11 +135,8 @@ extension ViewController: SpinMyGPDelegate {
         case .spinButtonTapped:
             debugPrint("Spin button tapped")
 
-        case .notifyMeTapped:
-            debugPrint("Notify Me tapped")
-
-        case .notificationEnabled:
-            debugPrint("Notifications enabled")
+        case .notificationScheduleRequested:
+            debugPrint("SpinMyGPEvent - Notification request to reschedule")
 
         case .soundButtonTapped:
             debugPrint("Sound setting changed")
